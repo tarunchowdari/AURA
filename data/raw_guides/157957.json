@@ -1,0 +1,420 @@
+{
+  "conclusion_raw": "To reassemble your device, follow these instructions in reverse order.",
+  "conclusion_rendered": "<p>To reassemble your device, follow these instructions in reverse order.</p>",
+  "difficulty": "Moderate",
+  "documents": [],
+  "flags": [
+    {
+      "title": "Community-Contributed Guide",
+      "flagid": "GUIDE_USER_CONTRIBUTED",
+      "text": "An awesome member of our community made this guide. It was not created by iFixit staff."
+    }
+  ],
+  "guideid": 157957,
+  "image": {
+    "id": 2864172,
+    "guid": "VGDG2utBLBCWtf2K",
+    "mini": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.mini",
+    "thumbnail": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.thumbnail",
+    "140x105": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.140x105",
+    "200x150": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.200x150",
+    "standard": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.standard",
+    "440x330": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.440x330",
+    "medium": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.medium",
+    "large": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.large",
+    "original": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.full"
+  },
+  "introduction_raw": "",
+  "introduction_rendered": "",
+  "featured_document_embed_url": "",
+  "featured_document_thumbnail_url": "",
+  "locale": "en",
+  "parts": [],
+  "prerequisites": [],
+  "steps": [
+    {
+      "title": "Check the iPhone 13 on DC Power",
+      "lines": [
+        {
+          "text_raw": "Prompt to boot and we see that the current jumps to 1.9 AMPs and hangs out.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Prompt to boot and we see that the current jumps to 1.9 AMPs and hangs out."
+        },
+        {
+          "text_raw": "That is a short circuit.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "That is a short circuit."
+        }
+      ],
+      "guideid": 157957,
+      "stepid": 330584,
+      "orderby": 1,
+      "revisionid": 3034427,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2864172,
+            "guid": "VGDG2utBLBCWtf2K",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/VGDG2utBLBCWtf2K.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "Diode mode to find the shorted line",
+      "lines": [
+        {
+          "text_raw": "Diode mode around (red probe on ground) to find the line that is short.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Diode mode around (red probe on ground) to find the line that is short."
+        },
+        {
+          "text_raw": "Don't fall in love with the cap that you find that shows you the shorted line.  It doesn't mean that it is the cause of the shorted line, though it could be.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Don't fall in love with the cap that you find that shows you the shorted line.  It doesn't mean that it is the cause of the shorted line, though it could be."
+        },
+        {
+          "text_raw": "If the line is short anywhere, the line is short everywhere.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "If the line is short anywhere, the line is short everywhere."
+        }
+      ],
+      "guideid": 157957,
+      "stepid": 330595,
+      "orderby": 2,
+      "revisionid": 3034441,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2864238,
+            "guid": "ScSnyF6GquytuwEF",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/ScSnyF6GquytuwEF.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "Determine the line with the short",
+      "lines": [
+        {
+          "text_raw": "This line is short, it looks alot like our 3PV0 Nand Power line that drives power  for the Nand chip in every phone.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "This line is short, it looks alot like our 3PV0 Nand Power line that drives power  for the Nand chip in every phone."
+        },
+        {
+          "text_raw": "That is a common line for shorts.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "That is a common line for shorts."
+        },
+        {
+          "text_raw": "Now determine which of these components on the line are the cause of the short.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Now determine which of these components on the line are the cause of the short."
+        }
+      ],
+      "guideid": 157957,
+      "stepid": 330585,
+      "orderby": 3,
+      "revisionid": 3033741,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2864173,
+            "guid": "SHZIQBl14YfaxPSe",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/SHZIQBl14YfaxPSe.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "Check with thermal cam",
+      "lines": [
+        {
+          "text_raw": "Connect with DC power (make note of the connector direction for the 13 on the squid)",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Connect with DC power (make note of the connector direction for the 13 on the squid)"
+        },
+        {
+          "text_raw": "Prompt to boot and look for heat near the NAND chip.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Prompt to boot and look for heat near the NAND chip."
+        },
+        {
+          "text_raw": "That cap is the cause of the short.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "That cap is the cause of the short."
+        }
+      ],
+      "guideid": 157957,
+      "stepid": 330586,
+      "orderby": 4,
+      "revisionid": 3033739,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2864255,
+            "guid": "kFmeRsCoEHOnpsBp",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/kFmeRsCoEHOnpsBp.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "Remove the shorted component",
+      "lines": [
+        {
+          "text_raw": "Remove the black coating from the shorted cap.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Remove the black coating from the shorted cap."
+        },
+        {
+          "text_raw": "Check the measurement, it is indeed measuring low resistance to ground.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Check the measurement, it is indeed measuring low resistance to ground."
+        },
+        {
+          "text_raw": "Safest way to remove this cap is to use the [link|https://ipadrehab.store/products/the-ipad-rehab-short-killer-and-reballing-blade-set?_pos=1&_sid=5dada0869&_ss=r|new_window=true|iPad Rehab Short Killer] and pop that cap off.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Safest way to remove this cap is to use the <a href=\"https://ipadrehab.store/products/the-ipad-rehab-short-killer-and-reballing-blade-set?_pos=1&amp;_sid=5dada0869&amp;_ss=r\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">iPad Rehab Short Killer</a> and pop that cap off."
+        },
+        {
+          "text_raw": "Check the line to make sure the short was removed.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Check the line to make sure the short was removed."
+        }
+      ],
+      "guideid": 157957,
+      "stepid": 330596,
+      "orderby": 5,
+      "revisionid": 3033744,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2864259,
+            "guid": "NPIrV3SEqCUxpvnB",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/NPIrV3SEqCUxpvnB.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "Prompt to boot and SUCCESS!!",
+      "lines": [
+        {
+          "text_raw": "Prompt to boot.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Prompt to boot."
+        },
+        {
+          "text_raw": "DC power looks normal, screen boots with touch.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "DC power looks normal, screen boots with touch."
+        }
+      ],
+      "guideid": 157957,
+      "stepid": 330587,
+      "orderby": 6,
+      "revisionid": 3033746,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2864175,
+            "guid": "ErrCEmYUTkRoRiMF",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/ErrCEmYUTkRoRiMF.full"
+          },
+          {
+            "id": 2864262,
+            "guid": "xVQdFCXqELcBpqff",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/xVQdFCXqELcBpqff.full"
+          }
+        ]
+      },
+      "comments": []
+    }
+  ],
+  "subject": "",
+  "summary": "",
+  "time_required": "10 minutes",
+  "time_required_min": 600,
+  "time_required_max": 600,
+  "title": "iPhone 13 No Power Easy Solution",
+  "tools": [
+    {
+      "type": "",
+      "quantity": 1,
+      "text": "iPad Rehab Short Killer",
+      "notes": null,
+      "url": "https://ipadrehab.store/products/the-ipad-rehab-short-killer-and-reballing-blade-set?_pos=1&_sid=5dada0869&_ss=r",
+      "thumbnail": null,
+      "isoptional": false,
+      "featured": false
+    },
+    {
+      "type": "",
+      "quantity": 1,
+      "text": "Seek Compact Pro",
+      "notes": null,
+      "url": "https://ipadrehab.store/products/the-ipad-rehab-short-killer-and-reballing-blade-set?_pos=1&_sid=5dada0869&_ss=r",
+      "thumbnail": null,
+      "isoptional": false,
+      "featured": false
+    }
+  ],
+  "type": "technique",
+  "revisionid": 1828217,
+  "created_date": 1676481856,
+  "published_date": 1676488644,
+  "modified_date": 1785840966,
+  "prereq_modified_date": 0,
+  "public": true,
+  "comments": [],
+  "category": "iPhone 13",
+  "url": "https://www.ifixit.com/Guide/iPhone+13+No+Power+Easy+Solution/157957",
+  "patrol_threshold": 10962,
+  "can_edit": true,
+  "favorited": false,
+  "author": {
+    "userid": 739239,
+    "username": "jessabethany",
+    "unique_username": "jessabethany",
+    "join_date": 1385999982,
+    "image": {
+      "id": 499254,
+      "guid": "CBqZ3UxTPPrifMQF",
+      "mini": "https://guide-images.cdn.ifixit.com/igi/CBqZ3UxTPPrifMQF.mini",
+      "thumbnail": "https://guide-images.cdn.ifixit.com/igi/CBqZ3UxTPPrifMQF.thumbnail",
+      "140x105": "https://guide-images.cdn.ifixit.com/igi/CBqZ3UxTPPrifMQF.140x105",
+      "200x150": "https://guide-images.cdn.ifixit.com/igi/CBqZ3UxTPPrifMQF.200x150",
+      "standard": "https://guide-images.cdn.ifixit.com/igi/CBqZ3UxTPPrifMQF.standard",
+      "440x330": "https://guide-images.cdn.ifixit.com/igi/CBqZ3UxTPPrifMQF.440x330",
+      "medium": "https://guide-images.cdn.ifixit.com/igi/CBqZ3UxTPPrifMQF.medium",
+      "original": "https://guide-images.cdn.ifixit.com/igi/CBqZ3UxTPPrifMQF.full"
+    },
+    "reputation": 30857,
+    "url": "https://www.ifixit.com/User/739239/jessabethany",
+    "teams": [
+      271,
+      3232
+    ]
+  },
+  "langid": "en",
+  "unreviewed_machine_translation": false,
+  "featured_documentid": null,
+  "intro_video_url": null,
+  "intro_video": null,
+  "completed": false,
+  "available_langids": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "jp",
+    "ko",
+    "pt",
+    "ru",
+    "tr",
+    "zh"
+  ]
+}

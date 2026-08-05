@@ -1,0 +1,258 @@
+{
+  "conclusion_raw": "To reassemble your device, follow these instructions in reverse order.",
+  "conclusion_rendered": "<p>To reassemble your device, follow these instructions in reverse order.</p>",
+  "difficulty": "Easy",
+  "documents": [],
+  "flags": [],
+  "guideid": 146227,
+  "image": {
+    "id": 2524013,
+    "guid": "EnSlrA4UWDoNwZCD",
+    "mini": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.mini",
+    "thumbnail": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.thumbnail",
+    "140x105": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.140x105",
+    "200x150": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.200x150",
+    "standard": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.standard",
+    "440x330": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.440x330",
+    "medium": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.medium",
+    "large": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.large",
+    "huge": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.huge",
+    "original": "https://guide-images.cdn.ifixit.com/igi/EnSlrA4UWDoNwZCD.full"
+  },
+  "introduction_raw": "Use this guide to remove or replace the SIM card tray in your iPhone 13. This guide is for the physical SIM card only; the embedded SIM (eSIM) is silicon-based and cannot be removed.",
+  "introduction_rendered": "<p>Use this guide to remove or replace the SIM card tray in your iPhone 13. This guide is for the physical SIM card only; the embedded SIM (eSIM) is silicon-based and cannot be removed.</p>",
+  "featured_document_embed_url": "",
+  "featured_document_thumbnail_url": "",
+  "locale": "en",
+  "parts": [
+    {
+      "text": "iPhone 13 Dual SIM Card Tray",
+      "notes": null,
+      "type": "",
+      "quantity": 1,
+      "url": "https://www.ifixit.com/products/iphone-13-dual-sim-card-tray",
+      "thumbnail": "https://cart-products.cdn.ifixit.com/cart-products/HPcYqYJRABKEHWrl.thumbnail",
+      "isoptional": false,
+      "featured": false
+    }
+  ],
+  "prerequisites": [],
+  "steps": [
+    {
+      "title": "Eject the SIM card tray",
+      "lines": [
+        {
+          "text_raw": "Insert a SIM card eject tool or a paperclip into the small hole in the SIM card tray, located on the volume button edge of the iPhone.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Insert a SIM card eject tool or a paperclip into the small hole in the SIM card tray, located on the volume button edge of the iPhone."
+        },
+        {
+          "text_raw": "Press firmly to eject the tray.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Press firmly to eject the tray."
+        }
+      ],
+      "guideid": 146227,
+      "stepid": 298256,
+      "orderby": 1,
+      "revisionid": 2762041,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2523990,
+            "guid": "AHErX6SDtFZxQnMd",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/AHErX6SDtFZxQnMd.full"
+          },
+          {
+            "id": 2523991,
+            "guid": "EMjDXIJEdwvAFELZ",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/EMjDXIJEdwvAFELZ.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "Remove the SIM card tray",
+      "lines": [
+        {
+          "text_raw": "Remove the SIM card tray from the iPhone.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Remove the SIM card tray from the iPhone."
+        },
+        {
+          "text_raw": "The SIM card will fall out of the tray easily.",
+          "bullet": "icon_note",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "The SIM card will fall out of the tray easily."
+        },
+        {
+          "text_raw": "When reinserting the SIM card, make sure it's in the proper orientation inside the tray.",
+          "bullet": "icon_reminder",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "When reinserting the SIM card, make sure it's in the proper orientation inside the tray."
+        },
+        {
+          "text_raw": "A thin rubber gasket around the SIM tray provides water and dust protection. If this gasket is damaged or missing, replace the gasket or the entire SIM tray to protect your iPhone's internal components.",
+          "bullet": "icon_reminder",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "A thin rubber gasket around the SIM tray provides water and dust protection. If this gasket is damaged or missing, replace the gasket or the entire SIM tray to protect your iPhone's internal components."
+        }
+      ],
+      "guideid": 146227,
+      "stepid": 298257,
+      "orderby": 2,
+      "revisionid": 2762043,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2523994,
+            "guid": "efhZe6oNFE1ChAtS",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/efhZe6oNFE1ChAtS.full"
+          },
+          {
+            "id": 2523993,
+            "guid": "JbAosMEZ1HI5SNMT",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/JbAosMEZ1HI5SNMT.full"
+          },
+          {
+            "id": 2523992,
+            "guid": "AR5MlYCFRXYN1xT1",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/AR5MlYCFRXYN1xT1.full"
+          }
+        ]
+      },
+      "comments": []
+    }
+  ],
+  "subject": "SIM Card Tray",
+  "summary": "Use this guide to remove or replace the SIM...",
+  "time_required": "1 minute",
+  "time_required_min": 60,
+  "time_required_max": 60,
+  "title": "iPhone 13 SIM Card Tray Replacement",
+  "tools": [
+    {
+      "type": "",
+      "quantity": 1,
+      "text": "SIM Card Eject Tool",
+      "notes": null,
+      "url": "https://www.ifixit.com/products/sim-card-eject-tool",
+      "thumbnail": "https://cart-products.cdn.ifixit.com/cart-products/OKbwbsAqNCv4lWAP.thumbnail",
+      "isoptional": false,
+      "featured": false
+    }
+  ],
+  "type": "replacement",
+  "revisionid": 1692070,
+  "created_date": 1637110390,
+  "published_date": 1639175166,
+  "modified_date": 1782119256,
+  "prereq_modified_date": 0,
+  "public": true,
+  "comments": [],
+  "category": "iPhone 13",
+  "url": "https://www.ifixit.com/Guide/iPhone+13+SIM+Card+Tray+Replacement/146227",
+  "patrol_threshold": 100000000,
+  "can_edit": true,
+  "favorited": false,
+  "author": {
+    "userid": 3837266,
+    "username": "Kyle Smith",
+    "unique_username": "kylesmith39",
+    "join_date": 1612202025,
+    "image": {
+      "id": 2443468,
+      "guid": "sIVUw3BNQMjFMSuH",
+      "mini": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.mini",
+      "thumbnail": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.thumbnail",
+      "140x105": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.140x105",
+      "200x150": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.200x150",
+      "standard": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.standard",
+      "440x330": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.440x330",
+      "medium": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.medium",
+      "large": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.large",
+      "huge": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.huge",
+      "original": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.full"
+    },
+    "reputation": 52625,
+    "url": "https://www.ifixit.com/User/3837266/Kyle+Smith",
+    "teams": []
+  },
+  "langid": "en",
+  "unreviewed_machine_translation": false,
+  "featured_documentid": null,
+  "intro_video_url": null,
+  "intro_video": null,
+  "completed": false,
+  "available_langids": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "jp",
+    "ko",
+    "nl",
+    "pt",
+    "ru",
+    "tr",
+    "zh"
+  ]
+}

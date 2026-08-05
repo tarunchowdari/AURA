@@ -1,0 +1,343 @@
+{
+  "conclusion_raw": "To reassemble your device, follow these instructions in reverse order.",
+  "conclusion_rendered": "<p>To reassemble your device, follow these instructions in reverse order.</p>",
+  "difficulty": "Easy",
+  "documents": [],
+  "flags": [],
+  "guideid": 146249,
+  "image": {
+    "id": 2543643,
+    "guid": "42xC63CoVc1QSsLl",
+    "mini": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.mini",
+    "thumbnail": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.thumbnail",
+    "140x105": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.140x105",
+    "200x150": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.200x150",
+    "standard": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.standard",
+    "440x330": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.440x330",
+    "medium": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.medium",
+    "large": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.large",
+    "huge": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.huge",
+    "original": "https://guide-images.cdn.ifixit.com/igi/42xC63CoVc1QSsLl.full"
+  },
+  "introduction_raw": "Use this guide to remove or replace the two screws securing the iPhone 13 display panel. These are the only screws on the exterior of the iPhone. They use a five-point design that is unique to Apple, requiring a specialty P2 pentalobe driver for removal.",
+  "introduction_rendered": "<p>Use this guide to remove or replace the two screws securing the iPhone 13 display panel. These are the only screws on the exterior of the iPhone. They use a five-point design that is unique to Apple, requiring a specialty P2 pentalobe driver for removal.</p>",
+  "featured_document_embed_url": "",
+  "featured_document_thumbnail_url": "",
+  "locale": "en",
+  "parts": [],
+  "prerequisites": [],
+  "steps": [
+    {
+      "title": "Remove the pentalobe screws",
+      "lines": [
+        {
+          "text_raw": "***Caution:*** Before you begin, discharge your iPhone battery below 25%. A charged lithium-ion battery can catch fire and/or explode if accidentally punctured.",
+          "bullet": "icon_caution",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "<strong>Caution:</strong> Before you begin, discharge your iPhone battery below 25%. A charged lithium-ion battery can catch fire and/or explode if accidentally punctured."
+        },
+        {
+          "text_raw": "Power off your iPhone before beginning disassembly.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Power off your iPhone before beginning disassembly."
+        },
+        {
+          "text_raw": "Remove the two 6.8\u00a0mm-long pentalobe P2 screws at the bottom edge of the iPhone.",
+          "bullet": "red",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Remove the two 6.8\u00a0mm-long pentalobe P2 screws at the bottom edge of the iPhone."
+        },
+        {
+          "text_raw": "Opening the iPhone's display will compromise its waterproof seals. Have replacement seals ready before you proceed past this step, or take care to avoid liquid exposure if you reassemble your iPhone without replacing the seals.",
+          "bullet": "icon_note",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Opening the iPhone's display will compromise its waterproof seals. Have replacement seals ready before you proceed past this step, or take care to avoid liquid exposure if you reassemble your iPhone without replacing the seals."
+        }
+      ],
+      "guideid": 146249,
+      "stepid": 298336,
+      "orderby": 1,
+      "revisionid": 2762759,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2524878,
+            "guid": "vBlTkvjcdirJLLYJ",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/vBlTkvjcdirJLLYJ.full"
+          }
+        ]
+      },
+      "comments": [
+        {
+          "commentid": 1033371,
+          "locale": "fr",
+          "context": "step",
+          "contextid": 298336,
+          "parentid": null,
+          "author": {
+            "userid": 4968135,
+            "username": "Mould",
+            "unique_username": "mould",
+            "join_date": 1761298390,
+            "image": {
+              "id": -32,
+              "guid": "default_avatar_placeholder_guid",
+              "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7",
+              "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.mini",
+              "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.thumbnail",
+              "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.140x105",
+              "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.200x150",
+              "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.standard",
+              "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.440x330",
+              "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.medium",
+              "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.large"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/4968135/Mould",
+            "teams": []
+          },
+          "title": "iPhone 13 Pentalobe Screws Replacement",
+          "text_raw": "Pourquoi le Tactile iphone 13 ne r\u00e9pond pas ?",
+          "text_rendered": "<p>Pourquoi le Tactile iphone 13 ne r\u00e9pond pas ?</p>",
+          "rating": 0,
+          "date": 1761298626,
+          "modified_date": 0,
+          "status": "public",
+          "replies": []
+        },
+        {
+          "commentid": 1038227,
+          "locale": "en",
+          "context": "step",
+          "contextid": 298336,
+          "parentid": null,
+          "author": {
+            "userid": 5010990,
+            "username": "Andy Sapora",
+            "unique_username": "andysapora19939",
+            "join_date": 1764100025,
+            "image": {
+              "id": 3871696,
+              "guid": "HfE6qAFKGstCDSvr",
+              "mini": "https://guide-images.cdn.ifixit.com/igi/HfE6qAFKGstCDSvr.mini",
+              "thumbnail": "https://guide-images.cdn.ifixit.com/igi/HfE6qAFKGstCDSvr.thumbnail",
+              "original": "https://guide-images.cdn.ifixit.com/igi/HfE6qAFKGstCDSvr.full"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/5010990/Andy+Sapora",
+            "teams": []
+          },
+          "title": "iPhone 13 Pentalobe Screws Replacement",
+          "text_raw": "Because this repair involves a very sensitive glued sensor cable transfer (which WILL disable face ID if done incorrectly) I feel like it's appropriate to warn folks before they start. Especially since the transfer of the sensor cable is much different from past models where the sensors were not glued to the screen. It WILL be harder to do and easier to damage this sensor cable when removing it from the original screen.  Here is a warning that is included in the purchase notes for the ifixit screen but which also should be listed here, before you start...\n\n\"True Tone functionality is disabled after a screen replacement, even when using an original Apple screen.\n\nThe upper sensor assembly is not included.\n\nThe upper sensor cable assembly on the back of the display is paired to your iPhone's logic board and must be transferred from your old display to your new one. The sensor assembly includes the flood illuminator, a part of the Face ID security feature. If it is damaged or replaced, Face ID will cease to function.\"",
+          "text_rendered": "<p>Because this repair involves a very sensitive glued sensor cable transfer (which WILL disable face ID if done incorrectly) I feel like it's appropriate to warn folks before they start. Especially since the transfer of the sensor cable is much different from past models where the sensors were not glued to the screen. It WILL be harder to do and easier to damage this sensor cable when removing it from the original screen.  Here is a warning that is included in the purchase notes for the ifixit screen but which also should be listed here, before you start...</p>\n\n<p>&quot;True Tone functionality is disabled after a screen replacement, even when using an original Apple screen.</p>\n\n<p>The upper sensor assembly is not included.</p>\n\n<p>The upper sensor cable assembly on the back of the display is paired to your iPhone's logic board and must be transferred from your old display to your new one. The sensor assembly includes the flood illuminator, a part of the Face ID security feature. If it is damaged or replaced, Face ID will cease to function.&quot;</p>",
+          "rating": 0,
+          "date": 1764102131,
+          "modified_date": 0,
+          "status": "public",
+          "replies": []
+        },
+        {
+          "commentid": 1048101,
+          "locale": "de",
+          "context": "step",
+          "contextid": 298336,
+          "parentid": null,
+          "author": {
+            "userid": 5230666,
+            "username": "Dieter",
+            "unique_username": "dieter10041",
+            "join_date": 1770304500,
+            "image": {
+              "id": -32,
+              "guid": "default_avatar_placeholder_guid",
+              "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1",
+              "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.mini",
+              "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.thumbnail",
+              "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.140x105",
+              "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.200x150",
+              "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.standard",
+              "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.440x330",
+              "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.medium",
+              "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.large"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/5230666/Dieter",
+            "teams": []
+          },
+          "title": "iPhone 13 Pentalobe Screws Replacement",
+          "text_raw": "''Vielen Dank, f\u00fcr diese tolle Anleitung. . Leider habe ich bei der Reparatur  das Display zerst\u00f6rt ,weil ich ohne Erfahrung nicht eruieren konnte ,welche Dicke das Display hat und ich zwischen die Displayschichten geraten bin und dieses zu Bruch ging. Von meinem Mi\u00dfgeschick abgesehen hat alles super funktioniert und das Iphone funktioniert wieder mit 100% Kapazit\u00e4t.Meine Empfehlung: Im Zweifel gleich Display mitbestellen.''",
+          "text_rendered": "<p><em>Vielen Dank, f\u00fcr diese tolle Anleitung. . Leider habe ich bei der Reparatur  das Display zerst\u00f6rt ,weil ich ohne Erfahrung nicht eruieren konnte ,welche Dicke das Display hat und ich zwischen die Displayschichten geraten bin und dieses zu Bruch ging. Von meinem Mi\u00dfgeschick abgesehen hat alles super funktioniert und das Iphone funktioniert wieder mit 100% Kapazit\u00e4t.Meine Empfehlung: Im Zweifel gleich Display mitbestellen.</em></p>",
+          "rating": 0,
+          "date": 1770304501,
+          "modified_date": 0,
+          "status": "public",
+          "replies": []
+        }
+      ]
+    }
+  ],
+  "subject": "Pentalobe Screws",
+  "summary": "Use this guide to remove or replace the two...",
+  "time_required": "1 minute",
+  "time_required_min": 60,
+  "time_required_max": 60,
+  "title": "iPhone 13 Pentalobe Screws Replacement",
+  "tools": [
+    {
+      "type": "",
+      "quantity": 1,
+      "text": "P2 Pentalobe Screwdriver iPhone",
+      "notes": null,
+      "url": "https://www.ifixit.com/products/p2-pentalobe-screwdriver-iphone",
+      "thumbnail": "https://cart-products.cdn.ifixit.com/cart-products/rEK2nSRa5FspqkP5.thumbnail",
+      "isoptional": false,
+      "featured": false
+    }
+  ],
+  "type": "replacement",
+  "revisionid": 1678072,
+  "created_date": 1637179243,
+  "published_date": 1639175195,
+  "modified_date": 1782119218,
+  "prereq_modified_date": 0,
+  "public": true,
+  "comments": [
+    {
+      "commentid": 993604,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 146249,
+      "parentid": null,
+      "author": {
+        "userid": 4637427,
+        "username": "mredig",
+        "unique_username": "mredig19560",
+        "join_date": 1736747290,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-12.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4637427/mredig",
+        "teams": []
+      },
+      "title": "iPhone 13 Pentalobe Screws Replacement",
+      "text_raw": "I'm glad I finally found a tutorial for this. I was struggling on step 1. Now I've completed it!",
+      "text_rendered": "<p>I'm glad I finally found a tutorial for this. I was struggling on step 1. Now I've completed it!</p>",
+      "rating": 0,
+      "date": 1736747291,
+      "modified_date": 0,
+      "status": "public",
+      "replies": [
+        {
+          "commentid": 1030686,
+          "locale": "en",
+          "context": "guide",
+          "contextid": 146249,
+          "parentid": 993604,
+          "author": {
+            "userid": 4943414,
+            "username": "KokotRoka",
+            "unique_username": "kokotroka",
+            "join_date": 1759671837,
+            "image": {
+              "id": -32,
+              "guid": "default_avatar_placeholder_guid",
+              "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1",
+              "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.mini",
+              "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.thumbnail",
+              "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.140x105",
+              "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.200x150",
+              "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.standard",
+              "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.440x330",
+              "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.medium",
+              "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-1.large"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/4943414/KokotRoka",
+            "teams": []
+          },
+          "title": "iPhone 13 Pentalobe Screws Replacement",
+          "text_raw": "yeah i was struggling too, thanks to this useful tutorial i struggle no more with step 1.",
+          "text_rendered": "<p>yeah i was struggling too, thanks to this useful tutorial i struggle no more with step 1.</p>",
+          "rating": 0,
+          "date": 1759671838,
+          "modified_date": 0,
+          "status": "public"
+        }
+      ]
+    }
+  ],
+  "category": "iPhone 13",
+  "url": "https://www.ifixit.com/Guide/iPhone+13+Pentalobe+Screws+Replacement/146249",
+  "patrol_threshold": 100000000,
+  "can_edit": true,
+  "favorited": false,
+  "author": {
+    "userid": 3837266,
+    "username": "Kyle Smith",
+    "unique_username": "kylesmith39",
+    "join_date": 1612202025,
+    "image": {
+      "id": 2443468,
+      "guid": "sIVUw3BNQMjFMSuH",
+      "mini": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.mini",
+      "thumbnail": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.thumbnail",
+      "140x105": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.140x105",
+      "200x150": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.200x150",
+      "standard": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.standard",
+      "440x330": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.440x330",
+      "medium": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.medium",
+      "large": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.large",
+      "huge": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.huge",
+      "original": "https://guide-images.cdn.ifixit.com/igi/sIVUw3BNQMjFMSuH.full"
+    },
+    "reputation": 52625,
+    "url": "https://www.ifixit.com/User/3837266/Kyle+Smith",
+    "teams": []
+  },
+  "langid": "en",
+  "unreviewed_machine_translation": false,
+  "featured_documentid": null,
+  "intro_video_url": null,
+  "intro_video": null,
+  "completed": false,
+  "available_langids": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "jp",
+    "ko",
+    "nl",
+    "pt",
+    "ru",
+    "tr",
+    "zh"
+  ]
+}

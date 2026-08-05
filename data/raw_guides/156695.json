@@ -1,0 +1,216 @@
+{
+  "conclusion_raw": "To reassemble your device, follow these instructions in reverse order.",
+  "conclusion_rendered": "<p>To reassemble your device, follow these instructions in reverse order.</p>",
+  "difficulty": "Moderate",
+  "documents": [],
+  "flags": [
+    {
+      "title": "Prerequisite Only",
+      "flagid": "GUIDE_PREREQ_ONLY",
+      "text": "This is a prerequisite-only guide! This guide is part of another procedure and isn\u2019t meant to be used alone."
+    }
+  ],
+  "guideid": 156695,
+  "image": {
+    "id": 2831371,
+    "guid": "nOJZPlQVxiTF32JZ",
+    "mini": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.mini",
+    "thumbnail": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.thumbnail",
+    "140x105": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.140x105",
+    "200x150": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.200x150",
+    "standard": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.standard",
+    "440x330": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.440x330",
+    "medium": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.medium",
+    "large": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.large",
+    "huge": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.huge",
+    "original": "https://guide-images.cdn.ifixit.com/igi/nOJZPlQVxiTF32JZ.full"
+  },
+  "introduction_raw": "This is a prerequisite-only guide! This guide is part of another procedure and ***isn't meant to be used alone***.",
+  "introduction_rendered": "<p>This is a prerequisite-only guide! This guide is part of another procedure and <strong>isn't meant to be used alone</strong>.</p>",
+  "featured_document_embed_url": "",
+  "featured_document_thumbnail_url": "",
+  "locale": "en",
+  "parts": [],
+  "prerequisites": [],
+  "steps": [
+    {
+      "title": "Unfasten the top right press connector cover",
+      "lines": [
+        {
+          "text_raw": "Use a T3 Torx driver to remove the four 1.5\u00a0mm screws securing the top right press connector cover.",
+          "bullet": "red",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Use a T3 Torx driver to remove the four 1.5\u00a0mm screws securing the top right press connector cover."
+        }
+      ],
+      "guideid": 156695,
+      "stepid": 327872,
+      "orderby": 1,
+      "revisionid": 3055897,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2831367,
+            "guid": "hOKXu4dFIGwHXGIR",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/hOKXu4dFIGwHXGIR.full"
+          },
+          {
+            "id": 2831368,
+            "guid": "BFKPCwSFJgn3Oauq",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/BFKPCwSFJgn3Oauq.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "Remove the top right press connector cover",
+      "lines": [
+        {
+          "text_raw": "Remove the top right press connector cover.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Remove the top right press connector cover."
+        }
+      ],
+      "guideid": 156695,
+      "stepid": 327873,
+      "orderby": 2,
+      "revisionid": 3010691,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2831369,
+            "guid": "Ktof1vOxGOiAhZh4",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/Ktof1vOxGOiAhZh4.full"
+          },
+          {
+            "id": 2831370,
+            "guid": "NQCPw45c5ZKfVJZj",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/NQCPw45c5ZKfVJZj.full"
+          }
+        ]
+      },
+      "comments": []
+    }
+  ],
+  "subject": "",
+  "summary": "This is a prerequisite-only guide! This guide...",
+  "time_required": "No estimate",
+  "time_required_min": 0,
+  "time_required_max": 0,
+  "title": "Right Port Connector Cover Removal",
+  "tools": [
+    {
+      "type": "",
+      "quantity": 1,
+      "text": "T4 Torx Screwdriver",
+      "notes": null,
+      "url": "https://www.ifixit.com/products/t4-torx-screwdriver",
+      "thumbnail": "https://cart-products.cdn.ifixit.com/cart-products/nVKPE6eDbtMuo6cf.thumbnail",
+      "isoptional": false,
+      "featured": false
+    },
+    {
+      "type": "",
+      "quantity": 1,
+      "text": "T3 Torx Screwdriver",
+      "notes": null,
+      "url": "https://www.ifixit.com/products/t3-torx-screwdriver",
+      "thumbnail": "https://cart-products.cdn.ifixit.com/cart-products/SxDAHoAQBgXwt2gw.thumbnail",
+      "isoptional": false,
+      "featured": false
+    }
+  ],
+  "type": "technique",
+  "revisionid": 1743029,
+  "created_date": 1672863993,
+  "published_date": 1680125321,
+  "modified_date": 1784659719,
+  "prereq_modified_date": 0,
+  "public": true,
+  "comments": [],
+  "category": "Macbook Air M2 2022",
+  "url": "https://www.ifixit.com/Guide/Right+Port+Connector+Cover+Removal/156695",
+  "patrol_threshold": 100000000,
+  "can_edit": true,
+  "favorited": false,
+  "author": {
+    "userid": 4187797,
+    "username": "Spencer Day",
+    "unique_username": "spencerd",
+    "join_date": 1663174574,
+    "image": {
+      "id": 2789165,
+      "guid": "RZXQUMNI6a3JIqJb",
+      "mini": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.mini",
+      "thumbnail": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.thumbnail",
+      "140x105": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.140x105",
+      "200x150": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.200x150",
+      "standard": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.standard",
+      "440x330": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.440x330",
+      "medium": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.medium",
+      "large": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.large",
+      "huge": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.huge",
+      "original": "https://guide-images.cdn.ifixit.com/igi/RZXQUMNI6a3JIqJb.full"
+    },
+    "reputation": 197796,
+    "url": "https://www.ifixit.com/User/4187797/Spencer+Day",
+    "teams": [
+      1,
+      41156
+    ]
+  },
+  "langid": "en",
+  "unreviewed_machine_translation": false,
+  "featured_documentid": null,
+  "intro_video_url": null,
+  "intro_video": null,
+  "completed": false,
+  "available_langids": [
+    "de",
+    "en",
+    "es",
+    "pt"
+  ]
+}

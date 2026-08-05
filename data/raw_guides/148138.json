@@ -1,0 +1,970 @@
+{
+  "conclusion_raw": "To reassemble your device, follow these instructions in reverse order.",
+  "conclusion_rendered": "<p>To reassemble your device, follow these instructions in reverse order.</p>",
+  "difficulty": "Very difficult",
+  "documents": [],
+  "flags": [
+    {
+      "title": "Community-Contributed Guide",
+      "flagid": "GUIDE_USER_CONTRIBUTED",
+      "text": "An awesome member of our community made this guide. It was not created by iFixit staff."
+    }
+  ],
+  "guideid": 148138,
+  "image": {
+    "id": 2590842,
+    "guid": "aMjbMhoXxHQOObvR",
+    "mini": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.mini",
+    "thumbnail": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.thumbnail",
+    "140x105": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.140x105",
+    "200x150": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.200x150",
+    "standard": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.standard",
+    "440x330": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.440x330",
+    "medium": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.medium",
+    "large": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.large",
+    "original": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.full"
+  },
+  "introduction_raw": "[video|https://www.youtube.com/watch?v=LxKr0gJVpJ8&t=31s]",
+  "introduction_rendered": "<div class=\"large videoFrame videoBox_center\" style=\"width:570px\"><div class=\"videoBox\"><div videoid=LxKr0gJVpJ8 class='youtube-player' data-title=\"YouTube video player\" src=\"https://www.youtube-nocookie.com/embed/LxKr0gJVpJ8?wmode=opaque&amp;start=31s\" style='background-image:url(\"https://i.ytimg.com/vi/LxKr0gJVpJ8/hqdefault.jpg\")' width=\"560\" height=\"315\" ></div></div></div>",
+  "featured_document_embed_url": "",
+  "featured_document_thumbnail_url": "",
+  "locale": "en",
+  "parts": [],
+  "prerequisites": [],
+  "steps": [
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "Recently, Phone Repair Guru posted a video about iPhone 13 screen replacement. After replacement, \u201cImportant Display Message\u201d pops up. What\u2019s worse, Face ID is not available. Since the iPhone 13 screen includes no flood illuminator module and all the parts for the TrueDepth system are housed in the iPhone itself.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Recently, Phone Repair Guru posted a video about iPhone 13 screen replacement. After replacement, \u201cImportant Display Message\u201d pops up. What\u2019s worse, Face ID is not available. Since the iPhone 13 screen includes no flood illuminator module and all the parts for the TrueDepth system are housed in the iPhone itself."
+        },
+        {
+          "text_raw": "REWA LAB speculates that the chip on the original screen has saved Face ID data. Transferring the chip to the new screen might solve the problem. Today, let\u2019s verify this speculation",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "REWA LAB speculates that the chip on the original screen has saved Face ID data. Transferring the chip to the new screen might solve the problem. Today, let\u2019s verify this speculation"
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303945,
+      "orderby": 1,
+      "revisionid": 2810330,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590842,
+            "guid": "aMjbMhoXxHQOObvR",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/aMjbMhoXxHQOObvR.full"
+          },
+          {
+            "id": 2590847,
+            "guid": "eAkMBysu4wr3FRDM",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/eAkMBysu4wr3FRDM.full"
+          },
+          {
+            "id": 2590848,
+            "guid": "Z4iMnulStTvxwjYK",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/Z4iMnulStTvxwjYK.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "In the first place, we test the Face ID function of iPhone 13. True Tone function is normal. Face ID can be set up and is working fine",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "In the first place, we test the Face ID function of iPhone 13. True Tone function is normal. Face ID can be set up and is working fine"
+        },
+        {
+          "text_raw": "Then we disassemble the phone and try to replace the screen with an original and genuine one. Remove the original screen.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Then we disassemble the phone and try to replace the screen with an original and genuine one. Remove the original screen."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303946,
+      "orderby": 2,
+      "revisionid": 2810336,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590849,
+            "guid": "ox63nlXDfjLSimnc",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/ox63nlXDfjLSimnc.full"
+          },
+          {
+            "id": 2590850,
+            "guid": "BswOVLamjaliVpBm",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/BswOVLamjaliVpBm.full"
+          },
+          {
+            "id": 2590851,
+            "guid": "MpcOuXCvl5AAbaKh",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/MpcOuXCvl5AAbaKh.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "Detach the sensor flex cable with Hot Air Gun at 100 \u00b0C. Please be careful not to damage the flex cable when you remove it .",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Detach the sensor flex cable with Hot Air Gun at 100 \u00b0C. Please be careful not to damage the flex cable when you remove it ."
+        },
+        {
+          "text_raw": "Attach the removed sensor flex cable to the new screen. Install the screws. Connect the new screen. Turn on the phone.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Attach the removed sensor flex cable to the new screen. Install the screws. Connect the new screen. Turn on the phone."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303947,
+      "orderby": 3,
+      "revisionid": 2810342,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590853,
+            "guid": "veyn4WDurNlNsXKW",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/veyn4WDurNlNsXKW.full"
+          },
+          {
+            "id": 2590854,
+            "guid": "NAy6A2nErE14mPvE",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/NAy6A2nErE14mPvE.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "\u201cImportant Display Message\u201d appears. Face ID can\u2019t be set up. True Tone disappears.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "\u201cImportant Display Message\u201d appears. Face ID can\u2019t be set up. True Tone disappears."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303948,
+      "orderby": 4,
+      "revisionid": 2829162,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2616243,
+            "guid": "r2vQ4BuHfe1oVAQq",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/r2vQ4BuHfe1oVAQq.full"
+          },
+          {
+            "id": 2590857,
+            "guid": "w5SIQLqm4XDLLfgk",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/w5SIQLqm4XDLLfgk.full"
+          },
+          {
+            "id": 2590858,
+            "guid": "ZDDCY4nbPUDDscSY",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/ZDDCY4nbPUDDscSY.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "Next, we try to transfer the IC on the original screen to the new screen. Remove the new screen. To prevent scratches on the screen during operations,  apply a protective film to the screen.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Next, we try to transfer the IC on the original screen to the new screen. Remove the new screen. To prevent scratches on the screen during operations,  apply a protective film to the screen."
+        },
+        {
+          "text_raw": "Heat the screen flex cable with Hot Air Gun at 100 \u00b0C. Gently pull up the flex cable.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Heat the screen flex cable with Hot Air Gun at 100 \u00b0C. Gently pull up the flex cable."
+        },
+        {
+          "text_raw": "To protect the screen, insert the reballing stencil under the flex cable for insulation.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "To protect the screen, insert the reballing stencil under the flex cable for insulation."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303949,
+      "orderby": 5,
+      "revisionid": 2810351,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590861,
+            "guid": "CbLilEEdDUbPy1R5",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/CbLilEEdDUbPy1R5.full"
+          },
+          {
+            "id": 2590862,
+            "guid": "PMFLLnhqqNQq3vgs",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/PMFLLnhqqNQq3vgs.full"
+          },
+          {
+            "id": 2590863,
+            "guid": "iGkaUfhZC1UZTDPb",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/iGkaUfhZC1UZTDPb.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "Apply high-temperature tape.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Apply high-temperature tape."
+        },
+        {
+          "text_raw": "Remove black adhesive around the chip with Hot Air Gun at 240 \u00b0C.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Remove black adhesive around the chip with Hot Air Gun at 240 \u00b0C."
+        },
+        {
+          "text_raw": "To remove the chip, set the temperature to 300 \u00b0C and airflow to 6 .",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "To remove the chip, set the temperature to 300 \u00b0C and airflow to 6 ."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303950,
+      "orderby": 6,
+      "revisionid": 2810359,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590865,
+            "guid": "FUZECwMq2uomefFP",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/FUZECwMq2uomefFP.full"
+          },
+          {
+            "id": 2590866,
+            "guid": "JOIXkrZ2gGMugIy3",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/JOIXkrZ2gGMugIy3.full"
+          },
+          {
+            "id": 2590867,
+            "guid": "kQ1lUCHdB1KF4crm",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/kQ1lUCHdB1KF4crm.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "Apply some middle-temperature Solder Paste.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Apply some middle-temperature Solder Paste."
+        },
+        {
+          "text_raw": "Clean the bonding pads with Soldering Iron at 360 \u00b0C and solder wick.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Clean the bonding pads with Soldering Iron at 360 \u00b0C and solder wick."
+        },
+        {
+          "text_raw": "Keep cleaning the bonding pads with PCB Cleaner.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Keep cleaning the bonding pads with PCB Cleaner."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303951,
+      "orderby": 7,
+      "revisionid": 2810363,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590868,
+            "guid": "Mk3VOjNTNZBCy5ZV",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/Mk3VOjNTNZBCy5ZV.full"
+          },
+          {
+            "id": 2590869,
+            "guid": "I6FeEK2Gx4SVZtW3",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/I6FeEK2Gx4SVZtW3.full"
+          },
+          {
+            "id": 2590870,
+            "guid": "AbbSGNbauDJybGox",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/AbbSGNbauDJybGox.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "Next, remove the chip on the original screen with the same method.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Next, remove the chip on the original screen with the same method."
+        },
+        {
+          "text_raw": "Clean tin on the chip of the original screen. Apply some middle-temperature Solder Paste to the bonding pads. Clean tin and black adhesive on the bonding pads of the chip with Solder Wick. Keep cleaning the bonding pads with PCB Cleaner.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Clean tin on the chip of the original screen. Apply some middle-temperature Solder Paste to the bonding pads. Clean tin and black adhesive on the bonding pads of the chip with Solder Wick. Keep cleaning the bonding pads with PCB Cleaner."
+        },
+        {
+          "text_raw": "Next, reball the chip. Put the reballing stencil in position. Apply a layer of middle-temperature Solder Paste evenly.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Next, reball the chip. Put the reballing stencil in position. Apply a layer of middle-temperature Solder Paste evenly."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303952,
+      "orderby": 8,
+      "revisionid": 2810371,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590871,
+            "guid": "2BvDEVaQRTHF1vLB",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/2BvDEVaQRTHF1vLB.full"
+          },
+          {
+            "id": 2590872,
+            "guid": "hsMN4UxpXSOm6sIS",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/hsMN4UxpXSOm6sIS.full"
+          },
+          {
+            "id": 2590875,
+            "guid": "mRrZKRCybQ1fL5Jh",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/mRrZKRCybQ1fL5Jh.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "After the solder balls are formed, clean with PCB cleaner. Apply Paste Flux to the bonding pads of the new screen.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "After the solder balls are formed, clean with PCB cleaner. Apply Paste Flux to the bonding pads of the new screen."
+        },
+        {
+          "text_raw": "Align the chip of the original screen. Solder the chip with Hot Air Gun at 300 \u00b0C. Remove high-temperature tape after the flex cable has cooled.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Align the chip of the original screen. Solder the chip with Hot Air Gun at 300 \u00b0C. Remove high-temperature tape after the flex cable has cooled."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303953,
+      "orderby": 9,
+      "revisionid": 2810374,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590876,
+            "guid": "iPegJa2omhBVf2vd",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/iPegJa2omhBVf2vd.full"
+          },
+          {
+            "id": 2590877,
+            "guid": "sORLIwZOBojYUjyN",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/sORLIwZOBojYUjyN.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "Connect the screen. Turn on the phone. There is no \u201cImportant Display Message\u201d.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Connect the screen. Turn on the phone. There is no \u201cImportant Display Message\u201d."
+        },
+        {
+          "text_raw": "Face ID can be set up and is working fine. But True Tone hasn\u2019t been restored.",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Face ID can be set up and is working fine. But True Tone hasn\u2019t been restored."
+        }
+      ],
+      "guideid": 148138,
+      "stepid": 303954,
+      "orderby": 10,
+      "revisionid": 2810377,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2590878,
+            "guid": "dFj5KAmPKfiTafhV",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/dFj5KAmPKfiTafhV.full"
+          },
+          {
+            "id": 2590879,
+            "guid": "SEagyW46sepHQBWH",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.large",
+            "original": "https://guide-images.cdn.ifixit.com/igi/SEagyW46sepHQBWH.full"
+          }
+        ]
+      },
+      "comments": [
+        {
+          "commentid": 1054680,
+          "locale": "en",
+          "context": "step",
+          "contextid": 303954,
+          "parentid": null,
+          "author": {
+            "userid": 5347890,
+            "username": "nowsath",
+            "unique_username": "nowsath",
+            "join_date": 1774553176,
+            "image": {
+              "id": -32,
+              "guid": "default_avatar_placeholder_guid",
+              "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5",
+              "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.mini",
+              "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.thumbnail",
+              "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.140x105",
+              "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.200x150",
+              "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.standard",
+              "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.440x330",
+              "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.medium",
+              "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.large"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/5347890/nowsath",
+            "teams": []
+          },
+          "title": "How to Fix iPhone 13 Face ID Not Working",
+          "text_raw": "TrueTone no?",
+          "text_rendered": "<p>TrueTone no?</p>",
+          "rating": 0,
+          "date": 1774555057,
+          "modified_date": 0,
+          "status": "public",
+          "replies": []
+        }
+      ]
+    }
+  ],
+  "subject": "",
+  "summary": "",
+  "time_required": "No estimate",
+  "time_required_min": 0,
+  "time_required_max": 0,
+  "title": "How to Fix iPhone 13 Face ID Not Working",
+  "tools": [],
+  "type": "technique",
+  "revisionid": 1868925,
+  "created_date": 1646117799,
+  "published_date": 1646119350,
+  "modified_date": 1785840031,
+  "prereq_modified_date": 0,
+  "public": true,
+  "comments": [
+    {
+      "commentid": 941100,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 148138,
+      "parentid": null,
+      "author": {
+        "userid": 2391455,
+        "username": "javad mv",
+        "unique_username": "javadmv",
+        "join_date": 1519197262,
+        "image": {
+          "id": 1347759,
+          "guid": "HSNXaSKXvZPCPWPr",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/HSNXaSKXvZPCPWPr.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/HSNXaSKXvZPCPWPr.thumbnail",
+          "140x105": "https://guide-images.cdn.ifixit.com/igi/HSNXaSKXvZPCPWPr.140x105",
+          "200x150": "https://guide-images.cdn.ifixit.com/igi/HSNXaSKXvZPCPWPr.200x150",
+          "standard": "https://guide-images.cdn.ifixit.com/igi/HSNXaSKXvZPCPWPr.standard",
+          "440x330": "https://guide-images.cdn.ifixit.com/igi/HSNXaSKXvZPCPWPr.440x330",
+          "medium": "https://guide-images.cdn.ifixit.com/igi/HSNXaSKXvZPCPWPr.medium",
+          "original": "https://guide-images.cdn.ifixit.com/igi/HSNXaSKXvZPCPWPr.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/2391455/javad+mv",
+        "teams": []
+      },
+      "title": "How to Fix iPhone 13 Face ID Not Working",
+      "text_raw": "this is old. now no need display ic change for face id.",
+      "text_rendered": "<p>this is old. now no need display ic change for face id.</p>",
+      "rating": 0,
+      "date": 1708511891,
+      "modified_date": 0,
+      "status": "public",
+      "replies": [
+        {
+          "commentid": 982213,
+          "locale": "en",
+          "context": "guide",
+          "contextid": 148138,
+          "parentid": 941100,
+          "author": {
+            "userid": 4601134,
+            "username": "David Rodriguez",
+            "unique_username": "davidrodri78929",
+            "join_date": 1729794962,
+            "image": {
+              "id": 3457056,
+              "guid": "jZ6PJfvlT6StlCHy",
+              "mini": "https://guide-images.cdn.ifixit.com/igi/jZ6PJfvlT6StlCHy.mini",
+              "thumbnail": "https://guide-images.cdn.ifixit.com/igi/jZ6PJfvlT6StlCHy.thumbnail",
+              "original": "https://guide-images.cdn.ifixit.com/igi/jZ6PJfvlT6StlCHy.full"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/4601134/David+Rodriguez",
+            "teams": []
+          },
+          "title": "How to Fix iPhone 13 Face ID Not Working",
+          "text_raw": "And.. how do you do?",
+          "text_rendered": "<p>And.. how do you do?</p>",
+          "rating": 0,
+          "date": 1729794962,
+          "modified_date": 0,
+          "status": "public"
+        },
+        {
+          "commentid": 1038144,
+          "locale": "en",
+          "context": "guide",
+          "contextid": 148138,
+          "parentid": 941100,
+          "author": {
+            "userid": 5010236,
+            "username": "Sarkar Azeem",
+            "unique_username": "sarkarazeem",
+            "join_date": 1764074393,
+            "image": {
+              "id": 3870845,
+              "guid": "c6qCRqyHjgQWQWwQ",
+              "mini": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.mini",
+              "thumbnail": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.thumbnail",
+              "140x105": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.140x105",
+              "200x150": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.200x150",
+              "standard": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.standard",
+              "440x330": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.440x330",
+              "medium": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.medium",
+              "large": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.large",
+              "original": "https://guide-images.cdn.ifixit.com/igi/c6qCRqyHjgQWQWwQ.full"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/5010236/Sarkar+Azeem",
+            "teams": []
+          },
+          "title": "How to Fix iPhone 13 Face ID Not Working",
+          "text_raw": "let me know how to fix without change IC",
+          "text_rendered": "<p>let me know how to fix without change IC</p>",
+          "rating": 0,
+          "date": 1764074594,
+          "modified_date": 0,
+          "status": "public"
+        }
+      ]
+    },
+    {
+      "commentid": 980075,
+      "locale": "jp",
+      "context": "guide",
+      "contextid": 148138,
+      "parentid": null,
+      "author": {
+        "userid": 4593853,
+        "username": "swanq",
+        "unique_username": "swanq",
+        "join_date": 1728541762,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-10.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4593853/swanq",
+        "teams": []
+      },
+      "title": "How to Fix iPhone 13 Face ID Not Working",
+      "text_raw": "\u7d50\u5c40\u76f4\u3089\u306a\u304b\u3063\u305f\u3093\u3067\u3059\u304b\uff1f",
+      "text_rendered": "<p>\u7d50\u5c40\u76f4\u3089\u306a\u304b\u3063\u305f\u3093\u3067\u3059\u304b\uff1f</p>",
+      "rating": 0,
+      "date": 1728541762,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 1063010,
+      "locale": "it",
+      "context": "guide",
+      "contextid": 148138,
+      "parentid": null,
+      "author": {
+        "userid": 5521807,
+        "username": "PS Coccodrill",
+        "unique_username": "coccodrillo25",
+        "join_date": 1780133302,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/5521807/PS+Coccodrill",
+        "teams": []
+      },
+      "title": "How to Fix iPhone 13 Face ID Not Working",
+      "text_raw": "Comprato da voi lo schermo e Face ID ma non vengono riconosciuti\n\niPhone 13 Pro",
+      "text_rendered": "<p>Comprato da voi lo schermo e Face ID ma non vengono riconosciuti</p>\n\n<p>iPhone 13 Pro</p>",
+      "rating": 0,
+      "date": 1780133302,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    }
+  ],
+  "category": "iPhone 13",
+  "url": "https://www.ifixit.com/Guide/How+to+Fix+iPhone+13+Face+ID+Not+Working/148138",
+  "patrol_threshold": 500,
+  "can_edit": true,
+  "favorited": false,
+  "author": {
+    "userid": 3746163,
+    "username": "REWA",
+    "unique_username": "rewatech",
+    "join_date": 1606211071,
+    "image": {
+      "id": 2264053,
+      "guid": "gCT31xnwvv6eJSUE",
+      "mini": "https://guide-images.cdn.ifixit.com/igi/gCT31xnwvv6eJSUE.mini",
+      "thumbnail": "https://guide-images.cdn.ifixit.com/igi/gCT31xnwvv6eJSUE.thumbnail",
+      "medium": "https://guide-images.cdn.ifixit.com/igi/gCT31xnwvv6eJSUE.medium",
+      "original": "https://guide-images.cdn.ifixit.com/igi/gCT31xnwvv6eJSUE.full"
+    },
+    "reputation": 19384,
+    "url": "https://www.ifixit.com/User/3746163/REWA",
+    "teams": []
+  },
+  "langid": "en",
+  "unreviewed_machine_translation": false,
+  "featured_documentid": null,
+  "intro_video_url": null,
+  "intro_video": null,
+  "completed": false,
+  "available_langids": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "jp",
+    "ko",
+    "pt",
+    "ru",
+    "tr",
+    "zh"
+  ]
+}

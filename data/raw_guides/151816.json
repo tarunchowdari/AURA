@@ -1,0 +1,1571 @@
+{
+  "conclusion_raw": "",
+  "conclusion_rendered": "",
+  "difficulty": "Moderate",
+  "documents": [],
+  "flags": [],
+  "guideid": 151816,
+  "image": {
+    "id": 2701252,
+    "guid": "EQU4pGUUExJ2uAS5",
+    "mini": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.mini",
+    "thumbnail": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.thumbnail",
+    "140x105": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.140x105",
+    "200x150": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.200x150",
+    "standard": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.standard",
+    "440x330": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.440x330",
+    "medium": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.medium",
+    "large": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.large",
+    "huge": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.huge",
+    "original": "https://guide-images.cdn.ifixit.com/igi/EQU4pGUUExJ2uAS5.full"
+  },
+  "introduction_raw": "Here's a logic board breakdown and chip ID for Apple's MacBook Air with M2 chip (2022).\n\nCheck out our [link|https://www.ifixit.com/News/62674/m2-macbook-air-teardown-apple-forgot-the-heatsink|M2 MacBook Air teardown|new_window=true] for more details.\n\n''Many thanks to our community member [link|https://www.ifixit.com/User/3536909/CChin|CChin] for his contributions!''\n\n[video|https://www.youtube.com/watch?v=NjP-aAhHhnE]",
+  "introduction_rendered": "<p>Here's a logic board breakdown and chip ID for Apple's MacBook Air with M2 chip (2022).</p>\n\n<p>Check out our <a href=\"https://www.ifixit.com/News/62674/m2-macbook-air-teardown-apple-forgot-the-heatsink\" target=\"_blank\">M2 MacBook Air teardown</a> for more details.</p>\n\n<p><em>Many thanks to our community member <a href=\"https://www.ifixit.com/User/3536909/CChin\">CChin</a> for his contributions!</em></p>\n\n<div class=\"large videoFrame videoBox_center\" style=\"width:570px\"><div class=\"videoBox\"><div videoid=NjP-aAhHhnE class='youtube-player' data-title=\"YouTube video player\" src=\"https://www.youtube-nocookie.com/embed/NjP-aAhHhnE?wmode=opaque\" style='background-image:url(\"https://i.ytimg.com/vi/NjP-aAhHhnE/hqdefault.jpg\")' width=\"560\" height=\"315\" ></div></div></div>",
+  "featured_document_embed_url": "",
+  "featured_document_thumbnail_url": "",
+  "locale": "en",
+  "parts": [],
+  "prerequisites": [],
+  "steps": [
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "IC identification, pt. 1:",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "IC identification, pt. 1:"
+        },
+        {
+          "text_raw": "Apple [link|https://www.apple.com/newsroom/2022/06/apple-unveils-m2-with-breakthrough-performance-and-capabilities/|new_window=true|APL1109 / 339S01067] M2 64-bit octa-core applications processor w/ GPU",
+          "bullet": "red",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Apple <a href=\"https://www.apple.com/newsroom/2022/06/apple-unveils-m2-with-breakthrough-performance-and-capabilities/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">APL1109 / 339S01067</a> M2 64-bit octa-core applications processor w/ GPU"
+        },
+        {
+          "text_raw": "SK hynix H58G56AK6HX052 4 GB LPDDR5 SDRAM memory",
+          "bullet": "orange",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "SK hynix H58G56AK6HX052 4 GB LPDDR5 SDRAM memory"
+        },
+        {
+          "text_raw": "SK hynix HN3T1BA4GAX170 256 GB NAND flash memory",
+          "bullet": "yellow",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "SK hynix HN3T1BA4GAX170 256 GB NAND flash memory"
+        },
+        {
+          "text_raw": "Apple APL109C / 343S00554 power management",
+          "bullet": "green",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Apple APL109C / 343S00554 power management"
+        },
+        {
+          "text_raw": "Apple APL109D / 343S00555 power management",
+          "bullet": "light_blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Apple APL109D / 343S00555 power management"
+        },
+        {
+          "text_raw": "Macronix [link|https://www.mxic.com.tw/en-us/products/NOR-Flash/Serial-NOR-Flash/Pages/spec.aspx?p=MX25S6473F&m=Serial%20NOR%20Flash&n=PM2860|new_window=true|MX25S6473F] 8 MB serial NOR flash memory",
+          "bullet": "blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Macronix <a href=\"https://www.mxic.com.tw/en-us/products/NOR-Flash/Serial-NOR-Flash/Pages/spec.aspx?p=MX25S6473F&amp;m=Serial%20NOR%20Flash&amp;n=PM2860\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MX25S6473F</a> 8 MB serial NOR flash memory"
+        },
+        {
+          "text_raw": "Likely STMicroelectronics serial EEPROM memory",
+          "bullet": "violet",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely STMicroelectronics serial EEPROM memory"
+        }
+      ],
+      "guideid": 151816,
+      "stepid": 316003,
+      "orderby": 1,
+      "revisionid": 2922836,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2701476,
+            "guid": "1A2NHYEY6dJcUcd4",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/1A2NHYEY6dJcUcd4.full"
+          },
+          {
+            "id": 2701961,
+            "guid": "TEmsOVMZfDXDPnNw",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/TEmsOVMZfDXDPnNw.full"
+          },
+          {
+            "id": 2701380,
+            "guid": "lF5qaW1tqJwGmmYl",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/lF5qaW1tqJwGmmYl.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "IC identification, pt. 2:",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "IC identification, pt. 2:"
+        },
+        {
+          "text_raw": "Texas Instruments SN012776B0 audio amplifier",
+          "bullet": "red",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments SN012776B0 audio amplifier"
+        },
+        {
+          "text_raw": "Texas Instruments CD3217B13 USB Type-C controller w/ power delivery",
+          "bullet": "orange",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments CD3217B13 USB Type-C controller w/ power delivery"
+        },
+        {
+          "text_raw": "Likely Apple Thunderbolt 3 redriver",
+          "bullet": "yellow",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely Apple Thunderbolt 3 redriver"
+        },
+        {
+          "text_raw": "Likely Texas Instruments USB 2.0 dual repeater",
+          "bullet": "green",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely Texas Instruments USB 2.0 dual repeater"
+        },
+        {
+          "text_raw": "GigaDevice [link|https://www.gigadevice.com/flash-memory/gd25q80e/|new_window=true|GD25Q80E] 1 MB serial NOR flash memory",
+          "bullet": "light_blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "GigaDevice <a href=\"https://www.gigadevice.com/flash-memory/gd25q80e/\" target=\"_blank\">GD25Q80E</a> 1 MB serial NOR flash memory"
+        },
+        {
+          "text_raw": "Winbond [link|https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q80DV|new_window=true|W25Q80DV] 1 MB serial NOR flash memory",
+          "bullet": "blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Winbond <a href=\"https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&amp;partNo=W25Q80DV\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">W25Q80DV</a> 1 MB serial NOR flash memory"
+        },
+        {
+          "text_raw": "Texas Instruments TPS65157B0 display power management",
+          "bullet": "violet",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments TPS65157B0 display power management"
+        }
+      ],
+      "guideid": 151816,
+      "stepid": 316005,
+      "orderby": 2,
+      "revisionid": 2906543,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2701845,
+            "guid": "EAHcYftkFxSYEl5V",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/EAHcYftkFxSYEl5V.full"
+          },
+          {
+            "id": 2701965,
+            "guid": "iCMaTukPiCS2EsjT",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/iCMaTukPiCS2EsjT.full"
+          }
+        ]
+      },
+      "comments": [
+        {
+          "commentid": 820449,
+          "locale": "en",
+          "context": "step",
+          "contextid": 316005,
+          "parentid": null,
+          "author": {
+            "userid": 528352,
+            "username": "JJ Wu",
+            "unique_username": "jjwu",
+            "join_date": 1351341763,
+            "image": {
+              "id": -32,
+              "guid": "default_avatar_placeholder_guid",
+              "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7",
+              "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.mini",
+              "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.thumbnail",
+              "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.140x105",
+              "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.200x150",
+              "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.standard",
+              "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.440x330",
+              "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.medium",
+              "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.large"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/528352/JJ+Wu",
+            "teams": []
+          },
+          "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+          "text_raw": "Likely Apple Thunderbolt 3 redriver\n\n-> if it is apple design, the chip marking should be with Apple logo or with Apple's part number such as APLXXXX/33XSXXXX etc. From the the chip marking, most likely, it is is customized part from existing suppliers.",
+          "text_rendered": "<p>Likely Apple Thunderbolt 3 redriver</p>\n\n<p>-&gt; if it is apple design, the chip marking should be with Apple logo or with Apple's part number such as APLXXXX/33XSXXXX etc. From the the chip marking, most likely, it is is customized part from existing suppliers.</p>",
+          "rating": 0,
+          "date": 1659427613,
+          "modified_date": 0,
+          "status": "public",
+          "replies": []
+        },
+        {
+          "commentid": 841469,
+          "locale": "en",
+          "context": "step",
+          "contextid": 316005,
+          "parentid": null,
+          "author": {
+            "userid": 4216737,
+            "username": "Zoltan",
+            "unique_username": "porneczi",
+            "join_date": 1668279797,
+            "image": {
+              "id": -32,
+              "guid": "default_avatar_placeholder_guid",
+              "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9",
+              "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9.mini",
+              "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9.thumbnail",
+              "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9.140x105",
+              "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9.200x150",
+              "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9.standard",
+              "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9.440x330",
+              "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9.medium",
+              "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-9.large"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/4216737/Zoltan",
+            "teams": []
+          },
+          "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+          "text_raw": "Did you find Audio Codec chip somewhere? I think there should be one based on that you found '***Cirrus Logic CS42L84A-CWZ Audio Codec' chip*** in Macbook Pro 14\" 2021",
+          "text_rendered": "<p>Did you find Audio Codec chip somewhere? I think there should be one based on that you found '<strong>Cirrus Logic CS42L84A-CWZ Audio Codec' chip</strong> in Macbook Pro 14&quot; 2021</p>",
+          "rating": 0,
+          "date": 1668280012,
+          "modified_date": 0,
+          "status": "public",
+          "replies": []
+        },
+        {
+          "commentid": 1009654,
+          "locale": "en",
+          "context": "step",
+          "contextid": 316005,
+          "parentid": null,
+          "author": {
+            "userid": 4751030,
+            "username": "kyung ho choi",
+            "unique_username": "kyunghochoi",
+            "join_date": 1746373011,
+            "image": {
+              "id": 3643268,
+              "guid": "PaQ2W6BMrqZvRAHU",
+              "mini": "https://guide-images.cdn.ifixit.com/igi/PaQ2W6BMrqZvRAHU.mini",
+              "thumbnail": "https://guide-images.cdn.ifixit.com/igi/PaQ2W6BMrqZvRAHU.thumbnail",
+              "original": "https://guide-images.cdn.ifixit.com/igi/PaQ2W6BMrqZvRAHU.full"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/4751030/kyung+ho+choi",
+            "teams": []
+          },
+          "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+          "text_raw": "I would like to get a chip related to Likelly Texas Instruments USB 2.0 dual repeater. Please tell me how",
+          "text_rendered": "<p>I would like to get a chip related to Likelly Texas Instruments USB 2.0 dual repeater. Please tell me how</p>",
+          "rating": 0,
+          "date": 1746373012,
+          "modified_date": 0,
+          "status": "public",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "IC identification, pt. 3:",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "IC identification, pt. 3:"
+        },
+        {
+          "text_raw": "Texas Instruments LP8548B1 LCD backlight driver",
+          "bullet": "red",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments LP8548B1 LCD backlight driver"
+        },
+        {
+          "text_raw": "Renesas RAA489900A6 battery charger",
+          "bullet": "orange",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Renesas RAA489900A6 battery charger"
+        },
+        {
+          "text_raw": "USI 339S01013 WiFi 802.11a/b/g/n/ac / Bluetooth 5.0 module",
+          "bullet": "yellow",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "USI 339S01013 WiFi 802.11a/b/g/n/ac / Bluetooth 5.0 module"
+        },
+        {
+          "text_raw": "Likely Renesas PWM power phase controller",
+          "bullet": "green",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely Renesas PWM power phase controller"
+        },
+        {
+          "text_raw": "Analog Devices [link|https://www.analog.com/en/products/lt8642-1.html|new_window=true|LT8642-1] 10 A synchronous step-down converter",
+          "bullet": "light_blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Analog Devices <a href=\"https://www.analog.com/en/products/lt8642-1.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LT8642-1</a> 10 A synchronous step-down converter"
+        },
+        {
+          "text_raw": "Texas Instruments TPS621371 DC-DC converter",
+          "bullet": "blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments TPS621371 DC-DC converter"
+        },
+        {
+          "text_raw": "NXP Semiconductor SN210V NFC controller w/ secure element",
+          "bullet": "violet",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "NXP Semiconductor SN210V NFC controller w/ secure element"
+        }
+      ],
+      "guideid": 151816,
+      "stepid": 316006,
+      "orderby": 3,
+      "revisionid": 2906545,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2701848,
+            "guid": "P4ShWUAYSoUGHwFQ",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/P4ShWUAYSoUGHwFQ.full"
+          },
+          {
+            "id": 2701966,
+            "guid": "fi6Tg3QLopZ4luEg",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/fi6Tg3QLopZ4luEg.full"
+          }
+        ]
+      },
+      "comments": [
+        {
+          "commentid": 857414,
+          "locale": "de",
+          "context": "step",
+          "contextid": 316006,
+          "parentid": null,
+          "author": {
+            "userid": 4253632,
+            "username": "Carsten Pauer",
+            "unique_username": "carstenpauer",
+            "join_date": 1674330112,
+            "image": {
+              "id": 2844019,
+              "guid": "dHewKW41HUI6Jj5P",
+              "mini": "https://guide-images.cdn.ifixit.com/igi/dHewKW41HUI6Jj5P.mini",
+              "thumbnail": "https://guide-images.cdn.ifixit.com/igi/dHewKW41HUI6Jj5P.thumbnail",
+              "original": "https://guide-images.cdn.ifixit.com/igi/dHewKW41HUI6Jj5P.full"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/4253632/Carsten+Pauer",
+            "teams": []
+          },
+          "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+          "text_raw": "Das MacBook Air M2 hat auch WLAN AX. (Unterst\u00fctzte PHY-Modi: 802.11 a/b/g/n/ac/ax) Dies nur als zus\u00e4tztliche Information da es in dem Text anscheinend fehlt...",
+          "text_rendered": "<p>Das MacBook Air M2 hat auch WLAN AX. (Unterst\u00fctzte PHY-Modi: 802.11 a/b/g/n/ac/ax) Dies nur als zus\u00e4tztliche Information da es in dem Text anscheinend fehlt...</p>",
+          "rating": 0,
+          "date": 1674330113,
+          "modified_date": 1674330129,
+          "status": "public",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "IC identification, pt. 4:",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "IC identification, pt. 4:"
+        },
+        {
+          "text_raw": "Texas Instruments [link|https://www.ti.com/product/TPS2595|new_window=true|TPS259570DSG] eFuse w/ overvoltage protection",
+          "bullet": "red",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments <a href=\"https://www.ti.com/product/TPS2595\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">TPS259570DSG</a> eFuse w/ overvoltage protection"
+        },
+        {
+          "text_raw": "Texas Instruments [link|https://www.ti.com/product/TPS25946|new_window=true|TPS259461LRPW] 5.5 A eFuse",
+          "bullet": "orange",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments <a href=\"https://www.ti.com/product/TPS25946\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">TPS259461LRPW</a> 5.5 A eFuse"
+        },
+        {
+          "text_raw": "Renesas SLG461xx mixed signal array",
+          "bullet": "yellow",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Renesas SLG461xx mixed signal array"
+        },
+        {
+          "text_raw": "Renesas [link|https://www.renesas.com/us/en/products/programmable-mixed-signal-asic-ip-products/greenpak-programmable-mixed-signal-products/other-greenpaks/slg46108-greenpak-programmable-mixed-signal-matrix|new_window=true|SLG46108] mixed signal array",
+          "bullet": "green",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Renesas <a href=\"https://www.renesas.com/us/en/products/programmable-mixed-signal-asic-ip-products/greenpak-programmable-mixed-signal-products/other-greenpaks/slg46108-greenpak-programmable-mixed-signal-matrix\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">SLG46108</a> mixed signal array"
+        },
+        {
+          "text_raw": "Likely Renesas [link|https://www.renesas.com/us/en/products/programmable-mixed-signal-asic-ip-products/greenpak-programmable-mixed-signal-products/other-greenpaks/slg46108-greenpak-programmable-mixed-signal-matrix|new_window=true|SLG46108] mixed signal array",
+          "bullet": "light_blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely Renesas <a href=\"https://www.renesas.com/us/en/products/programmable-mixed-signal-asic-ip-products/greenpak-programmable-mixed-signal-products/other-greenpaks/slg46108-greenpak-programmable-mixed-signal-matrix\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">SLG46108</a> mixed signal array"
+        },
+        {
+          "text_raw": "onsemi [link|https://www.onsemi.com/products/signal-conditioning-control/amplifiers-comparators/operational-amplifiers-op-amps/ncs333|new_window=true|NCS333A] single operational amplifier",
+          "bullet": "blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "onsemi <a href=\"https://www.onsemi.com/products/signal-conditioning-control/amplifiers-comparators/operational-amplifiers-op-amps/ncs333\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">NCS333A</a> single operational amplifier"
+        },
+        {
+          "text_raw": "Texas Instruments [link|https://www.ti.com/product/TPD4S311A|new_window=true|TPD4S311A] USB Type-C port protector",
+          "bullet": "violet",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments <a href=\"https://www.ti.com/product/TPD4S311A\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">TPD4S311A</a> USB Type-C port protector"
+        }
+      ],
+      "guideid": 151816,
+      "stepid": 316007,
+      "orderby": 4,
+      "revisionid": 2906547,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2701849,
+            "guid": "YsBWd4UGusZ6vGNF",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/YsBWd4UGusZ6vGNF.full"
+          },
+          {
+            "id": 2701967,
+            "guid": "ZFsRSGZlimZ3bZLb",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/ZFsRSGZlimZ3bZLb.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "IC identification, pt. 5:",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "IC identification, pt. 5:"
+        },
+        {
+          "text_raw": "Texas Instruments [link|https://www.ti.com/product/TVS2200|new_window=true|TVS2200] surge protection",
+          "bullet": "red",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments <a href=\"https://www.ti.com/product/TVS2200\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">TVS2200</a> surge protection"
+        },
+        {
+          "text_raw": "Likely Renesas SLG59M1777V load switch",
+          "bullet": "orange",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely Renesas SLG59M1777V load switch"
+        },
+        {
+          "text_raw": "Texas Instruments [link|https://www.ti.com/product/TPS727|new_window=true|TPS72748] 250 mA / 4.8 V LDO regulator",
+          "bullet": "yellow",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments <a href=\"https://www.ti.com/product/TPS727\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">TPS72748</a> 250 mA / 4.8 V LDO regulator"
+        },
+        {
+          "text_raw": "Likely Renesas [link|https://www.renesas.com/us/en/products/power-power-management/power-supply-support/hot-swap-ideal-diodeoring-fet-controllers/load-switches/slg59m1460v-greenfet-single-n-channel-load-switch|new_window=true|SLG59M1460V] 2.0 A load switch",
+          "bullet": "green",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely Renesas <a href=\"https://www.renesas.com/us/en/products/power-power-management/power-supply-support/hot-swap-ideal-diodeoring-fet-controllers/load-switches/slg59m1460v-greenfet-single-n-channel-load-switch\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">SLG59M1460V</a> 2.0 A load switch"
+        },
+        {
+          "text_raw": "Likely Renesas 1 A dual load switch",
+          "bullet": "light_blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely Renesas 1 A dual load switch"
+        },
+        {
+          "text_raw": "Likely Renesas load switch",
+          "bullet": "blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Likely Renesas load switch"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/74AVC1T45GX.html|new_window=true|74AVC1T45] voltage level translator/transceiver",
+          "bullet": "violet",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/74AVC1T45GX.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AVC1T45</a> voltage level translator/transceiver"
+        }
+      ],
+      "guideid": 151816,
+      "stepid": 316008,
+      "orderby": 5,
+      "revisionid": 2906550,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2701792,
+            "guid": "DUXYQfS54euHOnHO",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/DUXYQfS54euHOnHO.full"
+          },
+          {
+            "id": 2701968,
+            "guid": "Y4BBYbIe2K2Ucvv6",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/Y4BBYbIe2K2Ucvv6.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "IC identification, pt. 6:",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "IC identification, pt. 6:"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/LSF0101GM.html|new_window=true|LSF0101] 1-bit multi-voltage level translator",
+          "bullet": "red",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/LSF0101GM.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LSF0101</a> 1-bit multi-voltage level translator"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/LSF0102GS.html|new_window=true|LSF0102] 2-bit multi-voltage level translator",
+          "bullet": "orange",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/LSF0102GS.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LSF0102</a> 2-bit multi-voltage level translator"
+        },
+        {
+          "text_raw": "Texas Instruments [link|https://www.ti.com/product/LSF0102|new_window=true|LSF0102] 2-ch. multi-voltage level translator",
+          "bullet": "yellow",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments <a href=\"https://www.ti.com/product/LSF0102\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LSF0102</a> 2-ch. multi-voltage level translator"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/74AVC2T245GU.html|new_window=true|74AVC2T245] 2-bit translating transceiver",
+          "bullet": "green",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/74AVC2T245GU.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AVC2T245</a> 2-bit translating transceiver"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/74AVC4T774GU.html|new_window=true|74AVC4T774] 4-bit translating transceiver",
+          "bullet": "light_blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/voltage-translators-level-shifters/74AVC4T774GU.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AVC4T774</a> 4-bit translating transceiver"
+        },
+        {
+          "text_raw": "Diodes Incorporated [link|https://www.diodes.com/part/view/74LVC1G17/|new_window=true|74LVC1G17FS3-7] single Schmitt trigger buffer",
+          "bullet": "blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Diodes Incorporated <a href=\"https://www.diodes.com/part/view/74LVC1G17/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74LVC1G17FS3-7</a> single Schmitt trigger buffer"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/schmitt-triggers/74AUP1G17GM.html|new_window=true|74AUP1G17] Schmitt trigger",
+          "bullet": "violet",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/schmitt-triggers/74AUP1G17GM.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AUP1G17</a> Schmitt trigger"
+        }
+      ],
+      "guideid": 151816,
+      "stepid": 316009,
+      "orderby": 6,
+      "revisionid": 2978956,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2701813,
+            "guid": "dCHbS3AygW6J63QS",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/dCHbS3AygW6J63QS.full"
+          },
+          {
+            "id": 2701969,
+            "guid": "LNTfIPgJpqnryJTJ",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/LNTfIPgJpqnryJTJ.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "IC identification, pt. 7:",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "IC identification, pt. 7:"
+        },
+        {
+          "text_raw": "Texas Instruments [link|https://www.ti.com/product/SN74AUP1G07|new_window=true|SN74AUP1G07] single buffer",
+          "bullet": "red",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments <a href=\"https://www.ti.com/product/SN74AUP1G07\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">SN74AUP1G07</a> single buffer"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/buffers-inverters-drivers/74AUP1G34GX.html|new_window=true|74AUP1G34] single buffer",
+          "bullet": "orange",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/buffers-inverters-drivers/74AUP1G34GX.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AUP1G34</a> single buffer"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/buffers-inverters-drivers/74AUP2G07GS.html|new_window=true|74AUP2G07] dual buffer",
+          "bullet": "yellow",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/buffers-inverters-drivers/74AUP2G07GS.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AUP2G07</a> dual buffer"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/control-logic/gates/and-gates/74AUP1G08GX.html|new_window=true|74AUP1G08] single 2-input AND gate",
+          "bullet": "green",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/control-logic/gates/and-gates/74AUP1G08GX.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AUP1G08</a> single 2-input AND gate"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/control-logic/gates/nand-gates/74AUP1G00GX.html|new_window=true|74AUP1G00] single 2-input NAND gate",
+          "bullet": "light_blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/control-logic/gates/nand-gates/74AUP1G00GX.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AUP1G00</a> single 2-input NAND gate"
+        },
+        {
+          "text_raw": "Texas Instruments [link|https://www.ti.com/product/SN74AUP1G32|new_window=true|SN74AUP1G32] single 2-input OR gate",
+          "bullet": "blue",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Texas Instruments <a href=\"https://www.ti.com/product/SN74AUP1G32\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">SN74AUP1G32</a> single 2-input OR gate"
+        },
+        {
+          "text_raw": "Nexperia [link|https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/buffers-inverters-drivers/74AUP1G04GX.html|new_window=true|74AUP1G04] single inverter",
+          "bullet": "violet",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Nexperia <a href=\"https://www.nexperia.com/products/analog-logic-ics/asynchronous-interface-logic/buffers-inverters-drivers/74AUP1G04GX.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">74AUP1G04</a> single inverter"
+        }
+      ],
+      "guideid": 151816,
+      "stepid": 316010,
+      "orderby": 7,
+      "revisionid": 2906555,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2701853,
+            "guid": "kre4wDMgyEnMCGrE",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/kre4wDMgyEnMCGrE.full"
+          },
+          {
+            "id": 2701970,
+            "guid": "PWOb4ZohJiYOldbn",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/PWOb4ZohJiYOldbn.full"
+          }
+        ]
+      },
+      "comments": []
+    },
+    {
+      "title": "",
+      "lines": [
+        {
+          "text_raw": "Sensor IC identification:",
+          "bullet": "black",
+          "level": 0,
+          "lineid": null,
+          "text_rendered": "Sensor IC identification:"
+        },
+        {
+          "text_raw": "Bosch Sensortec 6-axis MEMS accelerometer & gyroscope",
+          "bullet": "red",
+          "level": 1,
+          "lineid": null,
+          "text_rendered": "Bosch Sensortec 6-axis MEMS accelerometer &amp; gyroscope"
+        }
+      ],
+      "guideid": 151816,
+      "stepid": 316012,
+      "orderby": 8,
+      "revisionid": 2906559,
+      "media": {
+        "type": "image",
+        "data": [
+          {
+            "id": 2701840,
+            "guid": "XafYUPmBKgqt6eKH",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/XafYUPmBKgqt6eKH.full"
+          },
+          {
+            "id": 2701971,
+            "guid": "PGDWV3Gxuj1qqVDY",
+            "mini": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.mini",
+            "thumbnail": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.thumbnail",
+            "140x105": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.140x105",
+            "200x150": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.200x150",
+            "standard": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.standard",
+            "440x330": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.440x330",
+            "medium": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.medium",
+            "large": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.large",
+            "huge": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.huge",
+            "original": "https://guide-images.cdn.ifixit.com/igi/PGDWV3Gxuj1qqVDY.full"
+          }
+        ]
+      },
+      "comments": [
+        {
+          "commentid": 908581,
+          "locale": "en",
+          "context": "step",
+          "contextid": 316012,
+          "parentid": null,
+          "author": {
+            "userid": 4379891,
+            "username": "\u5189\u5b9d\u5b9d",
+            "unique_username": "xgmevrarqjqhsmf",
+            "join_date": 1694000098,
+            "image": {
+              "id": 3063582,
+              "guid": "XnJiUdpZvQGsOcLd",
+              "mini": "https://guide-images.cdn.ifixit.com/igi/XnJiUdpZvQGsOcLd.mini",
+              "thumbnail": "https://guide-images.cdn.ifixit.com/igi/XnJiUdpZvQGsOcLd.thumbnail",
+              "original": "https://guide-images.cdn.ifixit.com/igi/XnJiUdpZvQGsOcLd.full"
+            },
+            "reputation": 1,
+            "url": "https://www.ifixit.com/User/4379891/%E5%86%89%E5%AE%9D%E5%AE%9D",
+            "teams": []
+          },
+          "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+          "text_raw": "maybe this chip has something to do with the Mac screen projection ability Apple Vision Pro offers",
+          "text_rendered": "<p>maybe this chip has something to do with the Mac screen projection ability Apple Vision Pro offers</p>",
+          "rating": 0,
+          "date": 1694000099,
+          "modified_date": 1694000131,
+          "status": "public",
+          "replies": []
+        }
+      ]
+    }
+  ],
+  "subject": "",
+  "summary": "Here's a logic board breakdown and chip ID for...",
+  "time_required": "No estimate",
+  "time_required_min": 0,
+  "time_required_max": 0,
+  "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+  "tools": [],
+  "type": "teardown",
+  "revisionid": 2010845,
+  "created_date": 1658176868,
+  "published_date": 1658270322,
+  "modified_date": 1785934811,
+  "prereq_modified_date": 0,
+  "public": true,
+  "comments": [
+    {
+      "commentid": 818571,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 528352,
+        "username": "JJ Wu",
+        "unique_username": "jjwu",
+        "join_date": 1351341763,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/528352/JJ+Wu",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Any idea about the vendor of audio codec is? Still Cirrus Logic?",
+      "text_rendered": "<p>Any idea about the vendor of audio codec is? Still Cirrus Logic?</p>",
+      "rating": 0,
+      "date": 1658476648,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 818585,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 528352,
+        "username": "JJ Wu",
+        "unique_username": "jjwu",
+        "join_date": 1351341763,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-7.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/528352/JJ+Wu",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Do you have Chip Identification for audio board?",
+      "text_rendered": "<p>Do you have Chip Identification for audio board?</p>",
+      "rating": 0,
+      "date": 1658484062,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 819017,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 1187328,
+        "username": "DG",
+        "unique_username": "geokbawmehzhe8l",
+        "join_date": 1430834949,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-2.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/1187328/DG",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "An accelerometer and gyro can greatly enhance the laptop\u2019s ability to locate itself in 3D space and enhance location awareness. This can help with its mesh location network for AirTags, or along with the camera and AI it can allow the laptop to leverage RoomPlan. The gyro/accel combo can also help with Spatial Audio and calibrate itself with AirPods. Wonder what future airpod features are coming down the pipe.",
+      "text_rendered": "<p>An accelerometer and gyro can greatly enhance the laptop\u2019s ability to locate itself in 3D space and enhance location awareness. This can help with its mesh location network for AirTags, or along with the camera and AI it can allow the laptop to leverage RoomPlan. The gyro/accel combo can also help with Spatial Audio and calibrate itself with AirPods. Wonder what future airpod features are coming down the pipe.</p>",
+      "rating": 0,
+      "date": 1658697853,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 823079,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4173636,
+        "username": "Caesar Ali",
+        "unique_username": "caesarali",
+        "join_date": 1660674581,
+        "image": {
+          "id": 2717082,
+          "guid": "XohIbxYX2411edKB",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/XohIbxYX2411edKB.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/XohIbxYX2411edKB.thumbnail",
+          "medium": "https://guide-images.cdn.ifixit.com/igi/XohIbxYX2411edKB.medium",
+          "original": "https://guide-images.cdn.ifixit.com/igi/XohIbxYX2411edKB.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4173636/Caesar+Ali",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Can you show the backside of this board?",
+      "text_rendered": "<p>Can you show the backside of this board?</p>",
+      "rating": 0,
+      "date": 1660674581,
+      "modified_date": 0,
+      "status": "public",
+      "replies": [
+        {
+          "commentid": 823728,
+          "locale": "en",
+          "context": "guide",
+          "contextid": 151816,
+          "parentid": 823079,
+          "author": {
+            "userid": 2315556,
+            "username": "Arthur Shi",
+            "unique_username": "arthurshi",
+            "join_date": 1515016191,
+            "image": {
+              "id": 2575114,
+              "guid": "oOCwj5L4cEFeKQyl",
+              "mini": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.mini",
+              "thumbnail": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.thumbnail",
+              "140x105": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.140x105",
+              "200x150": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.200x150",
+              "standard": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.standard",
+              "440x330": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.440x330",
+              "medium": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.medium",
+              "large": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.large",
+              "original": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.full"
+            },
+            "reputation": 344868,
+            "url": "https://www.ifixit.com/User/2315556/Arthur+Shi",
+            "teams": [
+              1,
+              41156
+            ]
+          },
+          "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+          "text_raw": "Hey Caesar!\n\nThe backside of the board is shown in the last photo of the first step.",
+          "text_rendered": "<p>Hey Caesar!</p>\n\n<p>The backside of the board is shown in the last photo of the first step.</p>",
+          "rating": 0,
+          "date": 1660860058,
+          "modified_date": 0,
+          "status": "public"
+        }
+      ]
+    },
+    {
+      "commentid": 830073,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4191293,
+        "username": "Manasa Vasishta",
+        "unique_username": "manasavasishta",
+        "join_date": 1663736166,
+        "image": {
+          "id": 2738468,
+          "guid": "gI6NXpA5hiUaXEKt",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/gI6NXpA5hiUaXEKt.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/gI6NXpA5hiUaXEKt.thumbnail",
+          "original": "https://guide-images.cdn.ifixit.com/igi/gI6NXpA5hiUaXEKt.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4191293/Manasa+Vasishta",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Hi, Great work! Any idea why does it have three CD3217B13 Type C controllers for two Type C ports in Step2? I see only two TBT3 and USB2 redriver as expected.",
+      "text_rendered": "<p>Hi, Great work! Any idea why does it have three CD3217B13 Type C controllers for two Type C ports in Step2? I see only two TBT3 and USB2 redriver as expected.</p>",
+      "rating": 0,
+      "date": 1663736167,
+      "modified_date": 1663736190,
+      "status": "public",
+      "replies": [
+        {
+          "commentid": 849717,
+          "locale": "en",
+          "context": "guide",
+          "contextid": 151816,
+          "parentid": 830073,
+          "author": {
+            "userid": 3536909,
+            "username": "CChin",
+            "unique_username": "cchin254",
+            "join_date": 1591858639,
+            "image": {
+              "id": 2146059,
+              "guid": "DJ1ZxmmraZ5cZEGR",
+              "mini": "https://guide-images.cdn.ifixit.com/igi/DJ1ZxmmraZ5cZEGR.mini",
+              "thumbnail": "https://guide-images.cdn.ifixit.com/igi/DJ1ZxmmraZ5cZEGR.thumbnail",
+              "140x105": "https://guide-images.cdn.ifixit.com/igi/DJ1ZxmmraZ5cZEGR.140x105",
+              "200x150": "https://guide-images.cdn.ifixit.com/igi/DJ1ZxmmraZ5cZEGR.200x150",
+              "standard": "https://guide-images.cdn.ifixit.com/igi/DJ1ZxmmraZ5cZEGR.standard",
+              "440x330": "https://guide-images.cdn.ifixit.com/igi/DJ1ZxmmraZ5cZEGR.440x330",
+              "medium": "https://guide-images.cdn.ifixit.com/igi/DJ1ZxmmraZ5cZEGR.medium",
+              "original": "https://guide-images.cdn.ifixit.com/igi/DJ1ZxmmraZ5cZEGR.full"
+            },
+            "reputation": 7159,
+            "url": "https://www.ifixit.com/User/3536909/CChin",
+            "teams": []
+          },
+          "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+          "text_raw": "Hi Manasa,[br]\n[br]\nTwo of the USB type-C controllers are used for driving the two USB type-C ports while the last one is likely used for the MagSafe 3 port for charging.[br]\n[br]\nTo illustrate what I said above, the predicted block diagram for this M2 Macbook Air is linked [link|https://guide-images.cdn.ifixit.com/igi/Dt5O5xdrenqhOwVf.full|here|new_window=true]. All of the three USB type-C controllers are boxed in red. #1 and #2 boxed are used for USB type-C ports while the last one boxed (#3) is used for driving the MagSafe port.",
+          "text_rendered": "<p>Hi Manasa,<br /><br />Two of the USB type-C controllers are used for driving the two USB type-C ports while the last one is likely used for the MagSafe 3 port for charging.<br /><br />To illustrate what I said above, the predicted block diagram for this M2 Macbook Air is linked <a href=\"https://guide-images.cdn.ifixit.com/igi/Dt5O5xdrenqhOwVf.full\" target=\"_blank\">here</a>. All of the three USB type-C controllers are boxed in red. #1 and #2 boxed are used for USB type-C ports while the last one boxed (#3) is used for driving the MagSafe port.</p>",
+          "rating": 0,
+          "date": 1671527977,
+          "modified_date": 0,
+          "status": "public"
+        }
+      ]
+    },
+    {
+      "commentid": 869866,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4282564,
+        "username": "gabrielcariocapfz",
+        "unique_username": "gabrielfer62252",
+        "join_date": 1678731632,
+        "image": {
+          "id": 2890412,
+          "guid": "LePF1lF2TD2MQE1j",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/LePF1lF2TD2MQE1j.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/LePF1lF2TD2MQE1j.thumbnail",
+          "original": "https://guide-images.cdn.ifixit.com/igi/LePF1lF2TD2MQE1j.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4282564/gabrielcariocapfz",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Do you have any idea of which die from SK Hynix those HN3T1BA4GAX170 are from? If they are like TLC 512Gb V7 176-Layers, or anything like that?",
+      "text_rendered": "<p>Do you have any idea of which die from SK Hynix those HN3T1BA4GAX170 are from? If they are like TLC 512Gb V7 176-Layers, or anything like that?</p>",
+      "rating": 0,
+      "date": 1678731633,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 883427,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4315651,
+        "username": "Mark Sprague",
+        "unique_username": "marksprague",
+        "join_date": 1683662916,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-4.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4315651/Mark+Sprague",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "What are the physical dimensions of the motherboard?",
+      "text_rendered": "<p>What are the physical dimensions of the motherboard?</p>",
+      "rating": 0,
+      "date": 1683662936,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 906750,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4284436,
+        "username": "Ben Toon",
+        "unique_username": "bentoon",
+        "join_date": 1678975627,
+        "image": {
+          "id": 2893428,
+          "guid": "qFAkyRrNRNAPniIF",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/qFAkyRrNRNAPniIF.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/qFAkyRrNRNAPniIF.thumbnail",
+          "original": "https://guide-images.cdn.ifixit.com/igi/qFAkyRrNRNAPniIF.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4284436/Ben+Toon",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Interesting what the NFC controller and gyroscope would be used for. As someone mentioned gyroscope is used for location somehow but I can't imagine a use for NFC unless its repurposed.",
+      "text_rendered": "<p>Interesting what the NFC controller and gyroscope would be used for. As someone mentioned gyroscope is used for location somehow but I can't imagine a use for NFC unless its repurposed.</p>",
+      "rating": 0,
+      "date": 1693221452,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 948343,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4487414,
+        "username": "Simo Hakim",
+        "unique_username": "simohakim",
+        "join_date": 1712099550,
+        "image": {
+          "id": 3272086,
+          "guid": "uRicyRUWXu1UsGP5",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/uRicyRUWXu1UsGP5.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/uRicyRUWXu1UsGP5.thumbnail",
+          "original": "https://guide-images.cdn.ifixit.com/igi/uRicyRUWXu1UsGP5.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4487414/Simo+Hakim",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Hello ! By any luck, is it possible to have a similar article regarding the A2337 M1 Macbook Air ?",
+      "text_rendered": "<p>Hello ! By any luck, is it possible to have a similar article regarding the A2337 M1 Macbook Air ?</p>",
+      "rating": 0,
+      "date": 1712099551,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 977577,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4584681,
+        "username": "Andreas Dimitriades",
+        "unique_username": "andreasdim48855",
+        "join_date": 1727040165,
+        "image": {
+          "id": 3427091,
+          "guid": "icqTC3JaOLxhCyPY",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/icqTC3JaOLxhCyPY.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/icqTC3JaOLxhCyPY.thumbnail",
+          "original": "https://guide-images.cdn.ifixit.com/igi/icqTC3JaOLxhCyPY.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4584681/Andreas+Dimitriades",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Any idea where I can buy the heatsink from?",
+      "text_rendered": "<p>Any idea where I can buy the heatsink from?</p>",
+      "rating": 0,
+      "date": 1727087057,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 977578,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4584681,
+        "username": "Andreas Dimitriades",
+        "unique_username": "andreasdim48855",
+        "join_date": 1727040165,
+        "image": {
+          "id": 3427091,
+          "guid": "icqTC3JaOLxhCyPY",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/icqTC3JaOLxhCyPY.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/icqTC3JaOLxhCyPY.thumbnail",
+          "original": "https://guide-images.cdn.ifixit.com/igi/icqTC3JaOLxhCyPY.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4584681/Andreas+Dimitriades",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "What about all the internal screws as well. I purchased a unit without the board. Managed to get a working board and now want to assemble it",
+      "text_rendered": "<p>What about all the internal screws as well. I purchased a unit without the board. Managed to get a working board and now want to assemble it</p>",
+      "rating": 0,
+      "date": 1727087164,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 982152,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4600818,
+        "username": "Abrarnajmi",
+        "unique_username": "abrarnajmi",
+        "join_date": 1729755350,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4600818/Abrarnajmi",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Macbook air M2 bios chip location",
+      "text_rendered": "<p>Macbook air M2 bios chip location</p>",
+      "rating": 0,
+      "date": 1729755351,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 982153,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 4600818,
+        "username": "Abrarnajmi",
+        "unique_username": "abrarnajmi",
+        "join_date": 1729755350,
+        "image": {
+          "id": -32,
+          "guid": "default_avatar_placeholder_guid",
+          "original": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5",
+          "mini": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.mini",
+          "thumbnail": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.thumbnail",
+          "140x105": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.140x105",
+          "200x150": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.200x150",
+          "standard": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.standard",
+          "440x330": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.440x330",
+          "medium": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.medium",
+          "large": "https://assets.cdn.ifixit.com/static/images/avatars/User/ifixit/avatar-5.large"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/4600818/Abrarnajmi",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "Macbook air M2 not installed macos and not showing serial number recovery mode, someone any idea please",
+      "text_rendered": "<p>Macbook air M2 not installed macos and not showing serial number recovery mode, someone any idea please</p>",
+      "rating": 0,
+      "date": 1729755494,
+      "modified_date": 1729755520,
+      "status": "public",
+      "replies": []
+    },
+    {
+      "commentid": 1040176,
+      "locale": "en",
+      "context": "guide",
+      "contextid": 151816,
+      "parentid": null,
+      "author": {
+        "userid": 5059120,
+        "username": "12\uc2dc25\ubd84",
+        "unique_username": "lrzcsqzhv1u31h",
+        "join_date": 1765352010,
+        "image": {
+          "id": 3897968,
+          "guid": "aqj6LKHyLTVo1RD5",
+          "mini": "https://guide-images.cdn.ifixit.com/igi/aqj6LKHyLTVo1RD5.mini",
+          "thumbnail": "https://guide-images.cdn.ifixit.com/igi/aqj6LKHyLTVo1RD5.thumbnail",
+          "original": "https://guide-images.cdn.ifixit.com/igi/aqj6LKHyLTVo1RD5.full"
+        },
+        "reputation": 1,
+        "url": "https://www.ifixit.com/User/5059120/12%EC%8B%9C25%EB%B6%84",
+        "teams": []
+      },
+      "title": "Macbook Air (M2 2022) Logic Board and Chip Identification",
+      "text_raw": "I'd like to know the cable and location of the keyboard backlight",
+      "text_rendered": "<p>I'd like to know the cable and location of the keyboard backlight</p>",
+      "rating": 0,
+      "date": 1765352059,
+      "modified_date": 0,
+      "status": "public",
+      "replies": []
+    }
+  ],
+  "category": "Macbook Air M2 2022",
+  "url": "https://www.ifixit.com/Guide/Macbook+Air+(M2+2022)+Logic+Board+and+Chip+Identification/151816",
+  "patrol_threshold": 100000000,
+  "can_edit": true,
+  "favorited": false,
+  "author": {
+    "userid": 2315556,
+    "username": "Arthur Shi",
+    "unique_username": "arthurshi",
+    "join_date": 1515016191,
+    "image": {
+      "id": 2575114,
+      "guid": "oOCwj5L4cEFeKQyl",
+      "mini": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.mini",
+      "thumbnail": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.thumbnail",
+      "140x105": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.140x105",
+      "200x150": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.200x150",
+      "standard": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.standard",
+      "440x330": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.440x330",
+      "medium": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.medium",
+      "large": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.large",
+      "original": "https://guide-images.cdn.ifixit.com/igi/oOCwj5L4cEFeKQyl.full"
+    },
+    "reputation": 344868,
+    "url": "https://www.ifixit.com/User/2315556/Arthur+Shi",
+    "teams": [
+      1,
+      41156
+    ]
+  },
+  "langid": "en",
+  "unreviewed_machine_translation": false,
+  "featured_documentid": null,
+  "intro_video_url": null,
+  "intro_video": null,
+  "completed": false,
+  "available_langids": [
+    "de",
+    "en",
+    "es",
+    "jp",
+    "pt"
+  ]
+}
