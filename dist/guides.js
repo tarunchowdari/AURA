@@ -1,6 +1,8 @@
 const guides = [
   {
-    device: 'Apple AirTag', job: 'Battery replacement', category: 'Accessories',
+    device: 'Apple AirTag',
+    illustration: {"step": 2, "file": "cell.svg", "caption": "Seat the CR2032 with the marked positive face visible."},
+    products: {"parts": [["Duracell CR2032 Â· check for AirTag compatibility on the pack", "https://duracell.com/products/cr-2032-lithium-coin-button-battery"]]}, job: 'Battery replacement', category: 'Accessories',
     model: /\bair\s?tag\b/i, symptom: /batter|dead|power|low charge|cr2032/i,
     query: 'My AirTag has a low battery', source: 'Apple Support', url: 'https://support.apple.com/en-us/102600',
     part: 'One 3 V CR2032 lithium cell labeled compatible with AirTag. Check compatibility when choosing a bitter-coated cell.',
@@ -11,7 +13,9 @@ const guides = [
     factors: [2,2,2,2,1], reason: 'The loose coin cell needs ingestion precautions.'
   },
   {
-    device: 'AirPods Pro', job: 'Ear tip replacement', category: 'Accessories',
+    device: 'AirPods Pro',
+    illustration: {"step": 2, "file": "ear-tip.svg", "caption": "Align the two oval fittings, then press at the base of the tip."},
+    products: {"parts": [["Apple ear tips Â· select your Pro generation and size", "https://www.apple.com/shop/accessories/all/headphones-speakers/ear-tips"]]}, job: 'Ear tip replacement', category: 'Accessories',
     model: /\bair\s?pods? pro\b/i, symptom: /tip|seal|fit|slip|loose|fall/i,
     query: 'My AirPods Pro ear tips keep slipping', source: 'Apple Support', url: 'https://support.apple.com/en-us/119849',
     part: 'One ear tip per affected earbud, made for your AirPods Pro generation. Try the sizes from your original box before buying replacements.',
@@ -22,7 +26,9 @@ const guides = [
     factors: [2,2,2,2,2], reason: 'The tip is an external, reversible snap fit.'
   },
   {
-    device: 'Framework Laptop 13 Pro', job: 'Expansion Card swap', category: 'Laptops',
+    device: 'Framework Laptop 13 Pro',
+    illustration: {"step": 2, "file": "card.svg", "caption": "Once unlocked, slide the Expansion Card straight out along its slot."},
+    products: {"parts": [["Framework USB-C Expansion Card Â· for a USB-C swap", "https://frame.work/products/usb-c-expansion-card"], ["Choose another port type", "https://frame.work/marketplace/expansion-cards"]]}, job: 'Expansion Card swap', category: 'Laptops',
     model: /\bframework (?:laptop )?13 pro\b/i, symptom: /port|card|module|hdmi|usb/i,
     query: 'How do I swap a Framework Laptop 13 Pro Expansion Card?', source: 'Framework Guides · Iroh', url: 'https://guides.frame.work/Guide/How+to+Install+and+Remove+Expansion+Cards/746',
     part: 'One Framework Expansion Card compatible with your mainboard and intended slot. Check the compatibility chart linked in the guide before ordering.',
@@ -36,7 +42,9 @@ const guides = [
 
 guides.push(
   {
-    category:'Mobiles', device:'Fairphone 5', job:'Back cover replacement',
+    category:'Mobiles', device:'Fairphone 5',
+    illustration: {"step": 1, "file": "cover.svg", "caption": "With the back facing you, begin at the lower-right cover notch."},
+    products: {"parts": [["Fairphone 5 replacement back cover", "https://www.fairphone.com/shop/fairphone-5-back-cover-267"]]}, job:'Back cover replacement',
     model:/\bfairphone\s*5\b/i, symptom:/back|rear|cover/i, query:'Replace the back cover of my Fairphone 5',
     source:'Fairphone Support', url:'https://support.fairphone.com/hc/en-us/articles/27601030187410',
     part:'One Fairphone 5 rear cover. Match the phone generation and choose the structural cover rather than a slip-on case.',
@@ -45,7 +53,9 @@ guides.push(
     check:'Inspect the entire seam. The cover should sit flush without rocking or gaps.', factors:[2,2,2,1,2], reason:'The replacement cover must match the phone generation.'
   },
   {
-    category:'Mobiles', device:'iPhone 13 family', job:'Unresponsive screen check',
+    category:'Mobiles', device:'iPhone 13 family',
+    illustration: {"step": 1, "file": "restart.svg", "caption": "Front view. Tap volume up, tap volume down, then hold the side button."},
+    products: {"tools": [["Lightning cable for a USB-C adapter", "https://www.apple.com/shop/product/muq93am/a/usb-c-to-lightning-cable-1-m"], ["20 W USB-C power adapter", "https://www.apple.com/shop/product/mwvv3am/a/20w-usb-c-power-adapter"]]}, job:'Unresponsive screen check',
     model:/\biphone\s*13\b/i, symptom:/black|froz|freez|unresponsive|turn on|dead|restart/i, query:'My iPhone 13 screen is black',
     source:'Apple Support', url:'https://support.apple.com/en-us/116940',
     part:'No replacement part is needed for this check.', tools:'A compatible Lightning cable and charger if the phone needs power.',
@@ -55,7 +65,9 @@ guides.push(
     factors:[2,2,2,2,2], reason:'The score describes the external restart check only.'
   },
   {
-    category:'Tablets', device:'Apple iPad', job:'Charging cable and adapter check',
+    category:'Tablets', device:'Apple iPad',
+    illustration: {"step": 2, "file": "charging.svg", "caption": "Test one substitution at a time so the result identifies the suspect item."},
+    products: {"tools": [["Lightning cable for a USB-C adapter", "https://www.apple.com/shop/product/muq93am/a/usb-c-to-lightning-cable-1-m"], ["USB-C cable for a USB-C port", "https://www.apple.com/shop/product/mw493am/a/60w-usb-c-charge-cable-1-m"], ["20 W USB-C power adapter", "https://www.apple.com/shop/product/mwvv3am/a/20w-usb-c-power-adapter"]]}, job:'Charging cable and adapter check',
     model:/\bipad\b/i, symptom:/charg|adapter|power cable/i, query:"My iPad won't charge",
     source:'Apple Support', url:'https://support.apple.com/en-us/102612',
     part:'Test with borrowed or spare equipment first. Replace the cable or adapter only if swapping that item restores charging.',
@@ -66,7 +78,9 @@ guides.push(
     factors:[2,2,2,1,2], reason:'The test requires compatible charging equipment.'
   },
   {
-    category:'Laptops', device:'MacBook Air', job:'No-power check',
+    category:'Laptops', device:'MacBook Air',
+    illustration: {"step": 2, "file": "power.svg", "caption": "Hold the power button for about ten seconds, release, then press it once."},
+    products: {"tools": [["Apple 35 W adapter Â· only for MacBook Air models listed under Compatibility", "https://www.apple.com/shop/product/mw2k3am/a/35w-dual-usb-c-port-power-adapter"]]}, job:'No-power check',
     model:/\bmacbook air\b/i, symptom:/power|start|dead|turn on/i, query:"My MacBook Air won't turn on",
     source:'Apple Support', url:'https://support.apple.com/en-us/102623',
     part:'Hold off on ordering a battery. First test the external power path.',
@@ -77,7 +91,9 @@ guides.push(
     factors:[2,2,2,1,2], reason:'A compatible charger helps isolate an external fault.'
   },
   {
-    category:'Desktops', device:'27-inch iMac (2020)', job:'Memory installation',
+    category:'Desktops', device:'27-inch iMac (2020)',
+    illustration: {"step": 2, "file": "memory.svg", "caption": "Grip the SO-DIMM at the side edges and keep fingers off the contacts."},
+    products: {"parts": [["OWC 16 GB module for the 2020 27-inch iMac Â· check your planned memory configuration", "https://eshop.macsales.com/item/owc-memory-pc-21300-ddr4-2666mhz-260-pin-so-dimm?sku=OWC2666DDR4S16P"]]}, job:'Memory installation',
     model:/^(?=.*\bimac\b)(?=.*\b2020\b)(?=.*\b27\b)/i, symptom:/memory|\bram\b|dimm/i, query:'Install RAM in my 27-inch iMac (2020)',
     source:'Apple Support', url:'https://support.apple.com/en-us/108317',
     part:'For the 2020 Retina 5K 27-inch iMac: 260-pin PC4-21333 DDR4-2666 SO-DIMMs, unbuffered and nonparity. Four slots support up to 32 GB each. Prefer matched modules.',
@@ -88,7 +104,9 @@ guides.push(
     factors:[2,2,2,1,1], reason:'Memory specifications and handling the display require care.'
   },
   {
-    category:'Accessories', device:'Surface Slim Pen 2', job:'Worn tip replacement',
+    category:'Accessories', device:'Surface Slim Pen 2',
+    illustration: {"step": 2, "file": "nib.svg", "caption": "Insert the narrow shaft first. The writing point stays outside the pen."},
+    products: {"parts": [["Microsoft Surface Slim Pen replacement tips", "https://www.microsoft.com/en-us/d/surface-slim-pen-tips/93z8rnz3r3fn"]], "tools": [["Precision straight tweezers", "https://www.adafruit.com/product/3096"]]}, job:'Worn tip replacement',
     model:/\b(?:surface )?slim pen 2\b/i, symptom:/tip|nib/i, query:'Replace the worn tip on my Surface Slim Pen 2',
     source:'Microsoft Support', url:'https://support.microsoft.com/en-us/surface/accessories/pen/replace-surface-pen-tips',
     part:'One replacement tip explicitly compatible with Surface Slim Pen 2.',
@@ -100,7 +118,9 @@ guides.push(
 );
 
 guides.push({
-  category:'Tablets', device:'Galaxy Tab A9 (SM-X110)', job:'microSD card replacement',
+  category:'Tablets', device:'Galaxy Tab A9 (SM-X110)',
+    illustration: {"step": 2, "file": "sd.svg", "caption": "When the card sits in the tray, its gold contacts face down."},
+    products: {"parts": [["Samsung EVO Select 128 GB microSDXC", "https://www.samsung.com/us/memory-storage/memory-card/evo-select-adapter-microsdxc-128gb-sku-mb-me128sa-am/"]], "tools": [["SIM and microSD tray eject tool Â· use the supplied pin if available", "https://www.ifixit.com/products/sim-card-eject-tool"]]}, job:'microSD card replacement',
   model:/\bsm[- ]?x110\b/i, symptom:/storage|sd|card/i,
   query:'Replace the microSD card in my Galaxy Tab A9 SM-X110', source:'Samsung · SM-X110 user manual', url:'https://device.report/m/b3a8661fe9f76006bf2fe3f7af11546392bb3c6387901c2c0734750e4dca46b9',
   part:'One compatible microSD card. Confirm the SM-X110 model in About tablet before selecting a card.',
@@ -109,7 +129,9 @@ guides.push({
   check:'Open My Files and check for SD card storage. If prompted to format a card that contains files you need, cancel and back it up first.',
   factors:[2,2,2,1,1], reason:'Card compatibility and protecting existing files require care.'
 },{
-  category:'Desktops', device:'Mac mini', job:'Power and display check',
+  category:'Desktops', device:'Mac mini',
+    illustration: {"step": 1, "file": "monitor.svg", "caption": "For an HDMI display, check the cable at both ends and power to both devices."},
+    products: {"tools": [["Belkin HDMI cable Â· for displays with HDMI input", "https://www.apple.com/shop/product/hll52zm/a/belkin-ultra-hd-high-speed-8k-4k-hdmi-cable-2-m"]]}, job:'Power and display check',
   model:/\bmac mini\b/i, symptom:/power|start|dead|turn on|black|blank|display/i,
   query:"My Mac mini won't turn on", source:'Apple Support', url:'https://support.apple.com/en-us/102623',
   part:'No part required for the initial checks.', tools:'A working outlet, monitor and display cable.',
